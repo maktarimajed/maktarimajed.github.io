@@ -486,13 +486,13 @@ details.case[open] > summary{border-bottom:1px solid var(--line)}
   <div class="in">
     <div class="sec-h">
       <div><span class="n">02 · Dashboards</span><h2 id="data-h">Performance and Analytics</h2></div>
-      <p>Interactive dashboards recreated from Power BI models. Explore service performance, printing, and lab utilization.</p>
+      <p>Interactive dashboards recreated from Power BI models. Explore service performance, printing, and device fleet utilization.</p>
     </div>
     <p class="dtab-hint">3 dashboards. Pick one to switch views.</p>
     <div class="dtabs" role="tablist" aria-label="Dashboard views">
       <button class="dtab" role="tab" id="t-svc" aria-controls="p-svc" aria-selected="true"><span class="dn">1</span><span class="dt">Service desk</span><span class="dd">Tickets and SLA by semester</span></button>
       <button class="dtab" role="tab" id="t-prt" aria-controls="p-prt" aria-selected="false"><span class="dn">2</span><span class="dt">Printing allowance</span><span class="dd">Student print use vs. allowance</span></button>
-      <button class="dtab" role="tab" id="t-lab" aria-controls="p-lab" aria-selected="false"><span class="dn">3</span><span class="dt">Lab right-sizing</span><span class="dd">Peak use by room</span></button>
+      <button class="dtab" role="tab" id="t-lab" aria-controls="p-lab" aria-selected="false"><span class="dn">3</span><span class="dt">Fleet right-sizing</span><span class="dd">Device count vs. peak use</span></button>
     </div>
 
     <div class="panel" role="tabpanel" id="p-svc" aria-labelledby="t-svc">
@@ -564,7 +564,7 @@ details.case[open] > summary{border-bottom:1px solid var(--line)}
           <div id="collegeBars" style="display:flex;flex-direction:column;gap:9px"></div>
         </div>
       </div>
-      <button type="button" class="dnext" data-go="t-lab">Next dashboard: Lab right-sizing <span aria-hidden="true">→</span></button>
+      <button type="button" class="dnext" data-go="t-lab">Next dashboard: Fleet right-sizing <span aria-hidden="true">→</span></button>
     </div>
 
     <div class="panel" role="tabpanel" id="p-lab" aria-labelledby="t-lab" hidden>
