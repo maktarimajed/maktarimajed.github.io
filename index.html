@@ -361,6 +361,16 @@ details.case[open] > summary{border-bottom:1px solid var(--line)}
 .opts .opt:hover,#svcAll:hover{border-color:var(--accent)}
 .opts .opt[aria-pressed="true"],#svcAll[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--tile)}
 .opts .opt:focus-visible,#svcAll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* hover hint on clickable charts */
+button.colb{position:relative;cursor:pointer}
+button.colb::after{content:attr(data-tip);position:absolute;left:50%;top:0;transform:translate(-50%,calc(-100% - 6px));background:var(--ink);color:var(--tile);font-size:.75rem;font-weight:550;line-height:1.3;white-space:nowrap;padding:5px 10px;border-radius:6px;pointer-events:none;opacity:0;transition:opacity .12s;z-index:5}
+button.colb:first-child::after{left:0;transform:translate(0,calc(-100% - 6px))}
+button.colb:nth-last-child(1)::after,button.colb:nth-last-child(2):not(:first-child)::after{left:auto;right:0;transform:translate(0,calc(-100% - 6px))}
+button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
+.colb.peek .bar{background:color-mix(in srgb,var(--accent) 55%,var(--bar))}
+.colb.peek .v{color:var(--ink);font-weight:600}
+.colb.on.peek .bar{background:var(--accent)}
+@media (hover:none){button.colb::after{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script type="text/javascript">
@@ -730,7 +740,7 @@ details.case[open] > summary{border-bottom:1px solid var(--line)}
   function drawCols(id,xid,key,max,fmt,target){
     var h=SEM.map(function(d,i){
       var cls='colb'+(sel===i?' on':'')+(key==='p'&&sel<0&&d.p>5?' hot':'');
-      return '<button type="button" class="'+cls+'" data-i="'+i+'" aria-pressed="'+(sel===i)+'" aria-label="'+d.k+': '+fmt(d[key])+'"><span class="v">'+fmt(d[key])+'</span><span class="bar" style="height:'+(d[key]/max*100*0.86)+'%"></span></button>';
+      return '<button type="button" class="'+cls+'" data-i="'+i+'" aria-pressed="'+(sel===i)+'" data-tip="'+(sel===i?'Select again to view all semesters':'Select to view '+d.k)+'" aria-label="'+d.k+': '+fmt(d[key])+'"><span class="v">'+fmt(d[key])+'</span><span class="bar" style="height:'+(d[key]/max*100*0.86)+'%"></span></button>';
     }).join('');
     if(target!=null)h+='<div class="target" style="bottom:'+(target/max*100*0.86)+'%"><span>5% target</span></div>';
     $(id).innerHTML=h;
@@ -755,6 +765,13 @@ details.case[open] > summary{border-bottom:1px solid var(--line)}
     var b=e.target.closest('.colb');if(!b)return;var i=+b.getAttribute('data-i');sel=(sel===i?-1:i);renderSvc();
   });});
   $('svcAll').addEventListener('click',function(){sel=-1;renderSvc();});
+  function peek(i){['tixCols','slaCols'].forEach(function(id){[].forEach.call($(id).querySelectorAll('.colb'),function(c){c.classList.toggle('peek',c.getAttribute('data-i')===i);});});}
+  ['tixCols','slaCols'].forEach(function(id){
+    $(id).addEventListener('mouseover',function(e){var b=e.target.closest('.colb');peek(b?b.getAttribute('data-i'):null);});
+    $(id).addEventListener('mouseleave',function(){peek(null);});
+    $(id).addEventListener('focusin',function(e){var b=e.target.closest('.colb');peek(b?b.getAttribute('data-i'):null);});
+    $(id).addEventListener('focusout',function(){peek(null);});
+  });
   renderSvc();
 
   var PT={
