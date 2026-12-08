@@ -344,7 +344,6 @@ details.case{position:relative}
 .c-x:hover,.c-x:focus-visible{color:var(--accent);border-color:var(--accent)}
 .c-x svg{width:14px;height:14px}
 .cgrid details.case[open] .c-foot .s-chev{visibility:hidden}
-.cgrid details.case[open]{order:-1}
 .c-closebar{display:flex;justify-content:flex-end;padding:10px 22px 14px;border-top:1px solid var(--line)}
 .c-close{display:inline-flex;align-items:center;gap:6px;font-size:.86rem;font-weight:600;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--tile);cursor:pointer}
 .c-close svg{width:12px;height:12px}
@@ -1066,12 +1065,16 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
     var bar=document.createElement('div');bar.className='c-closebar';
     var c=document.createElement('button');c.type='button';c.className='c-close';c.setAttribute('aria-label','Close '+name);c.innerHTML='Close '+X;c.addEventListener('click',close);
     bar.appendChild(c);d.insertBefore(x,d.querySelector('.case-body'));d.appendChild(bar);
+    sm.addEventListener('click',function(){d._top=sm.getBoundingClientRect().top;});
     d.addEventListener('toggle',function(){
       syncExp();
       if(!d.open||bulk)return;
       /* one case study at a time: close the others and bring this one to the top of its grid */
+      /* one case study at a time: close the others and keep the clicked card where it was on screen */
+      var before=d._top!=null?d._top:sm.getBoundingClientRect().top;d._top=null;
       [].forEach.call(document.querySelectorAll('details.case'),function(o){if(o!==d&&o.open)o.open=false;});
-      requestAnimationFrame(function(){var r=sm.getBoundingClientRect();if(r.top<70||r.top>innerHeight*0.4)scrollTo({top:r.top+scrollY-90,behavior:'smooth'});});
+      var shift=sm.getBoundingClientRect().top-before;
+      if(Math.abs(shift)>1)scrollTo({top:scrollY+shift,behavior:'instant'});
     });
   });
 
