@@ -1049,7 +1049,7 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
   var LI_CERTS='https://www.linkedin.com/in/majedmaktari/details/certifications/';
   var CERT_LINKS={'itil-pm':LI_CERTS,'itil-cds':LI_CERTS,'itil-cai':LI_CERTS,'itil-f':LI_CERTS,'project-plus':LI_CERTS};
   [].forEach.call(document.querySelectorAll('[data-cert]'),function(li){var u=CERT_LINKS[li.getAttribute('data-cert')];
-    if(u){var a=document.createElement('a');a.className='verify';a.href=u;a.target='_blank';a.rel='noopener';a.textContent=u===LI_CERTS?'Verify on LinkedIn ↗':'Verify ↗';a.setAttribute('aria-label','Verify '+li.firstElementChild.firstChild.textContent.trim()+(u===LI_CERTS?' on LinkedIn':''));li.firstElementChild.insertBefore(a,li.firstElementChild.querySelector('br'));}});
+    if(u){var a=document.createElement('a');a.className='verify';a.href=u;a.target='_blank';a.rel='noopener';a.textContent=u===LI_CERTS?'View on LinkedIn ↗':'Verify ↗';a.setAttribute('aria-label',(u===LI_CERTS?'View ':'Verify ')+li.firstElementChild.firstChild.textContent.trim()+(u===LI_CERTS?' on LinkedIn':''));li.firstElementChild.insertBefore(a,li.firstElementChild.querySelector('br'));}});
 
   var exp=document.getElementById('expandAll');
   if(exp){exp.addEventListener('click',function(){
