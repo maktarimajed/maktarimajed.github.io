@@ -10,13 +10,17 @@
   gtag('config', 'G-WPHSTF5SW3');
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="IT operations and service delivery portfolio: measured results in SLA performance, hardware right-sizing, print services and procurement at Purdue University Fort Wayne.">
+<meta name="description" content="IT leadership, project management and service delivery portfolio: budget ownership, team development, technology lifecycle planning and measured results at Purdue IT.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Majed Maktari · IT Operations and Service Delivery">
-<meta property="og:description" content="IT operations and service delivery portfolio: measured results in SLA performance, hardware right-sizing, print services and procurement at Purdue University Fort Wayne.">
+<meta property="og:title" content="Majed Maktari · IT Leadership, Project Management and Service Delivery">
+<meta property="og:description" content="IT leadership, project management and service delivery portfolio: budget ownership, team development, technology lifecycle planning and measured results at Purdue IT.">
+<meta property="og:url" content="https://maktarimajed.github.io/">
+<meta name="author" content="Majed Maktari">
+<meta name="keywords" content="IT leadership, IT operations manager, project management, service delivery, technology lifecycle planning, ITIL 4, budget management, Power BI">
+<link rel="canonical" href="https://maktarimajed.github.io/">
 <meta name="twitter:card" content="summary">
 <style>html,body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
-<title>Majed Maktari Portfolio</title>
+<title>Majed Maktari · IT Leadership, Project Management and Service Delivery</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,62..125,300..800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap">
@@ -54,7 +58,7 @@ em.q{font-family:var(--q);font-style:italic;font-weight:500;letter-spacing:0}
 /* top bar */
 .mast{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--band);color:var(--bink);border-bottom:1px solid var(--bline)}
 .mast .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding-block:12px}
-.mast b{font-weight:700;letter-spacing:-.01em}
+.mast b{font-weight:700;letter-spacing:-.01em;white-space:nowrap}
 .mast nav{display:flex;flex-wrap:wrap;gap:2px 4px;align-items:center}
 .mast nav a{text-decoration:none;color:var(--bmid);font-size:.9rem;padding:6px 10px;border-radius:6px}
 .mast nav a:hover{color:var(--bink);background:var(--band2)}
@@ -375,6 +379,32 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,12px);background:#e8b665;color:#173023;font-size:.92rem;font-weight:600;padding:10px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+/* additions: lifecycle mini chart, AI flow, credential links, career documents, four dashboard tabs */
+.pcr{grid-template-columns:7.4rem minmax(0,1fr)}
+.mcols{display:flex;align-items:flex-end;gap:6px;height:112px;border-bottom:1px solid var(--mid)}
+.mcol{flex:1;display:flex;align-items:flex-end;justify-content:center;gap:2px;height:100%;min-width:0}
+.mcol i{display:block;flex:1;max-width:13px;background:var(--accent);border-radius:3px 3px 0 0}
+.mcol i.alt{background:var(--gold)}
+.mx{display:flex;gap:6px}
+.mx span{flex:1;text-align:center;font-size:.68rem;color:var(--light);min-width:0}
+.flow{display:flex;flex-direction:column;gap:5px;font-size:.8rem;line-height:1.3}
+.flow span{background:var(--tile);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.flow span.k{border-color:var(--accent);color:var(--accent);font-weight:600}
+.flow i{align-self:center;width:1.5px;height:7px;background:var(--light)}
+.golink{font-size:.88rem;font-weight:600;color:var(--accent);margin-top:4px;align-self:flex-start}
+.verify{font-size:.76rem;font-weight:600;color:var(--accent);margin-left:8px;white-space:nowrap}
+.docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.doc{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--tile);border-radius:10px;padding:10px 14px;text-decoration:none;font-size:.9rem}
+.doc:hover{border-color:var(--accent)}
+.doc b{font-weight:600;display:block;line-height:1.2}
+.doc small{color:var(--mid);font-size:.78rem}
+.doc svg{width:20px;height:20px;color:var(--accent);flex:none}
+.dtabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.dtabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.dtabs{grid-template-columns:1fr}}
+.colb.alt .bar{background:var(--gold)}
+.cyc{flex:1;display:flex;align-items:flex-end;justify-content:center;gap:3px;height:100%;min-width:0}
+.cyc .colb{max-width:44px}
 </style>
 <script type="text/javascript">
   (function(c,l,a,r,i,t,y){
@@ -389,33 +419,35 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
 <header class="mast">
   <div class="in">
     <b>Majed Maktari</b>
-    <nav aria-label="Sections"><a href="#work">Work</a><a href="#data">Data</a><a href="#recognition">Recognition</a><a href="#background" class="hs">Background</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#data">Dashboards</a><a href="#recognition">Recognition</a><a href="#background" class="hs">Background</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
 <section class="hero" aria-label="Introduction">
   <div class="in">
     <div>
-      <p class="kicker">IT Operations | Systems Administration | Service Delivery | Automation</p>
-      <h1>Turning IT challenges into <em class="q">measurable results.</em></h1>
-      <p class="lede">I lead a 13-person IT support team at Purdue University Fort Wayne, overseeing services that support 1,500+ computers and 80+ printers. My work combines technical problem-solving, process improvement, and data-driven decisions to improve service reliability, reduce costs, and deliver better support.</p>
-      <ul class="opsrow" aria-label="Operational scope">
+      <p class="kicker">IT Leadership | Project Management | Service Delivery | Technology Planning</p>
+      <h1>IT leadership backed by <em class="q">measurable results.</em></h1>
+      <p class="lede">I lead learning-space technology services at Purdue IT in Fort Wayne. I directly control an approximately $250,000 annual operating budget, have grown my IT support team from 5 to 13 since 2023, and plan the lifecycle of about 1,500 computers and 80 printers.</p>
+      <p class="lede">My work connects day-to-day service delivery with multi-year planning: data-driven investment decisions, well-run projects, and people who are trained to deliver.</p>
+      <ul class="opsrow" aria-label="Scope of responsibility">
+        <li><b>$250K</b><span>annual budget I control</span></li>
+        <li><b>5→13</b><span>team growth since 2023</span></li>
         <li><b>1,500+</b><span>computers</span></li>
         <li><b>80+</b><span>printers</span></li>
-        <li><b>5</b><span>print servers</span></li>
-        <li><b>13</b><span>technicians</span></li>
       </ul>
       <div class="cta-row">
         <button class="btn gold" id="copyEmail" type="button">Copy email</button>
         <a class="btn line" href="https://www.linkedin.com/in/majedmaktari/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn line" href="#work">See the work</a>
+        <a class="btn line" href="docs/Majed-Maktari-CV.pdf" download>Download CV</a>
         <span class="ok" id="copied" aria-live="polite"></span>
         <span id="emailText" hidden>maktarimajed@gmail.com</span>
       </div>
     </div>
     <div class="heroviz">
       <div class="big">97.5%</div>
-      <p class="hcap">Reduction in SLA misses</p>
+      <p class="hcap">lower SLA miss rate: the share of tickets missing SLA, Fall 2023 vs Spring 2026</p>
       <svg class="spark" viewBox="0 0 300 80" role="img" aria-label="Share of tickets missing SLA by semester, from 28.1% to 0.7%">
   <line x1="0" y1="66" x2="300" y2="66" class="tgt"/>
   <text x="300" y="60" text-anchor="end" class="tgtl">5% target</text>
@@ -423,70 +455,89 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
   <circle cx="0" cy="6" r="3.5" class="pt0"/><circle cx="300" cy="69.4" r="4.5" class="pt"/>
 </svg>
       <div class="slapair"><div><b>28.1%</b><span>Fall 2023</span></div><div><b>0.7%</b><span>Spring 2026</span></div></div>
-      <div class="total"><b>$200K+</b><span>in estimated savings and cost avoidance through smarter IT investments.</span></div>
+      <div class="total"><b>$129,280</b><span>estimated purchases avoided in the Windows 11 refresh by sizing rooms to real use.</span></div>
     </div>
   </div>
 </section>
 
 <section class="comp" aria-label="Core competencies">
   <div class="in">
-    <div><h3>Infrastructure and systems</h3><p>Windows Server, Active Directory, macOS, Jamf, PaperCut MF, endpoint lifecycle management</p></div>
-    <div><h3>Service management and leadership</h3><p>ITIL 4, TeamDynamix, incident and problem management, SLA reporting, vendor coordination, team supervision</p></div>
-    <div><h3>Automation and analytics</h3><p>Power BI, Power Apps, Power Automate, SQL, SharePoint, JavaScript, Python</p></div>
+    <div><h3>Leadership and planning</h3><p>Team development, budget ownership, technology lifecycle planning, procurement, vendor management, CompTIA Project+</p></div>
+    <div><h3>Service delivery</h3><p>ITIL 4 Practice Manager, TeamDynamix, SLA reporting, incident and problem management, knowledge management</p></div>
+    <div><h3>Systems, automation and analytics</h3><p>Windows Server, Active Directory, PaperCut MF, Jamf-managed macOS, Power BI, Power Apps, Microsoft Copilot, SQL</p></div>
   </div>
 </section>
 
 <section class="sec" id="work" aria-labelledby="work-h">
   <div class="in">
     <div class="sec-h">
-      <div><span class="n">01 · Selected work</span><h2 id="work-h">Challenges, decisions, and results</h2></div>
-      <p>Click any project to see the problem, the decision and the result.</p>
+      <div><span class="n">01 · Selected work</span><h2 id="work-h">Leadership, planning and delivery</h2></div>
+      <p>Each case study sets out the challenge, my role, who I worked with, the constraints and the outcome. Click any project to open it.</p>
     </div>
     <div class="case-tools"><button type="button" class="expand-all" id="expandAll" aria-expanded="false">Expand all</button></div>
     <div id="cases">
       <details class="case">
-        <summary><span class="s-title">Scaling IT Service Delivery</span><span class="s-line">Standardized ticketing and launched QR intake</span><span class="s-fig"><b>97.5%</b><small>fewer SLA misses</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <summary><span class="s-title">Building a Scalable Service Team</span><span class="s-line">Grew and cross-trained the team while ticket volume tripled</span><span class="s-fig"><b>97.5%</b><small>lower SLA miss rate</small></span><span class="s-chev" aria-hidden="true"></span></summary>
         <div class="case-body">
-          <div class="viz"><b class="fig">3.5×</b><p class="figl">more tickets per fall semester, with SLA misses down 97%</p><div class="mbars"><div class="mb"><span>Fall 2023</span><div class="mbt"><div class="mbf mute" style="width:28.4%"></div></div><b>57</b></div><div class="mb"><span>Fall 2025</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>201</b></div></div><p class="vizcap"><span>Tickets per fall semester</span></p></div>
-          <div class="txt"><p class="meta">Service delivery · Team leadership</p><dl class="pcr"><dt>Problem</dt><dd>In October 2023, inconsistent ticketing practices and limited reporting options contributed to a 28% SLA miss rate.</dd><dt>Approach</dt><dd>Standardized ticketing, established a 5% SLA target, introduced Quick Ticket QR codes, and led and trained a 13-person IT support team.</dd><dt class="res">Result</dt><dd class="res"><b>Ticket volume increased 3.5× while SLA misses dropped to 0.7%.</b> In Fall 2026, consolidated two support groups into one cross-trained team of 13.</dd></dl></div>
+          <div class="viz"><b class="fig">28.1% → 0.7%</b><p class="figl">share of tickets missing SLA, Fall 2023 to Spring 2026</p><div class="mbars"><div class="mb"><span>Team, Oct 2023</span><div class="mbt"><div class="mbf mute" style="width:38.5%"></div></div><b>5</b></div><div class="mb"><span>Team, 2026</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>13</b></div><div class="mb"><span>Fall 2023 tickets</span><div class="mbt"><div class="mbf mute" style="width:28.4%"></div></div><b>57</b></div><div class="mb"><span>Fall 2025 tickets</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>201</b></div></div><p class="vizcap"><span>About 19 technicians trained since 2023</span></p></div>
+          <div class="txt"><p class="meta">Team leadership · Service delivery · ITIL 4</p><dl class="pcr"><dt>Challenge</dt><dd>When I took over in October 2023, ticketing was inconsistent, reporting was limited, support was split between two specialized teams, and 28.1% of tickets missed SLA.</dd><dt>My role</dt><dd>Team supervisor and service lead: hiring, scheduling, training, intake design and performance reporting.</dd><dt>Stakeholders</dt><dd>Technicians and student staff, the Purdue IT service desk, faculty, students and campus departments.</dd><dt>Constraints</dt><dd>Coverage had to grow across more locations without adding staff, and student technicians work around class schedules.</dd><dt>Approach</dt><dd>Merged the two groups into one cross-trained team when TechHub joined in 2024, introduced proactive lab rounds and structured applicant assessments, standardized ticketing, launched QR-code Quick Ticket intake, and tracked performance against a 5% target in Power BI.</dd><dt class="res">Outcome</dt><dd class="res"><b>The team grew from 5 to 13, and about 19 technicians have been trained since 2023.</b> Tickets per fall semester grew from 57 to 201 while the share missing SLA fell to 0.7% by Spring 2026. Several changes happened over the same period, so no single one is credited with the result.</dd></dl></div>
         </div>
       </details>
       <details class="case">
-        <summary><span class="s-title">Smarter Hardware Planning</span><span class="s-line">Used readiness scans and usage data to right-size a Windows 11 refresh</span><span class="s-fig"><b>$129,280</b><small>avoided</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <summary><span class="s-title">Technology Lifecycle Planning</span><span class="s-line">Six-year replacement forecast comparing two lifecycle strategies</span><span class="s-fig"><b>1,309</b><small>computers planned</small></span><span class="s-chev" aria-hidden="true"></span></summary>
         <div class="case-body">
-          <div class="viz"><b class="fig">$129,280</b><p class="figl">avoided in the Windows 11 refresh</p><div class="mbars"><div class="mb"><span>Flagged</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>271</b></div><div class="mb"><span>Bought</span><div class="mbt"><div class="mbf " style="width:52.8%"></div></div><b>143</b></div></div></div>
-          <div class="txt"><p class="meta">Capacity planning · Power BI</p><dl class="pcr"><dt>Problem</dt><dd>A readiness scan flagged 271 computers that couldn't run Windows 11. The default was to replace them all.</dd><dt>Decision</dt><dd>Used peak utilization data to right-size labs, close an underused lab, and retire 15 unnecessary residence hall computers.</dd><dt class="res">Result</dt><dd class="res"><b>Purchased 143 instead of 271 computers.</b> Applied the same approach to future refreshes, prioritizing reuse (70 machines reused, ~80 repurposed).</dd></dl></div>
+          <div class="viz"><b class="fig">274 vs 22</b><p class="figl">summer 2027 replacements on a six-year vs seven-year cycle</p>
+            <div class="mcols" role="img" aria-label="Replacements per summer, six-year vs seven-year cycle: 2027 274 vs 22, 2028 291 vs 252, 2029 299 vs 291, 2030 344 vs 299, 2031 77 vs 344, 2032 23 vs 77"><div class="mcol"><i style="height:79.7%"></i><i class="alt" style="height:6.4%"></i></div><div class="mcol"><i style="height:84.6%"></i><i class="alt" style="height:73.3%"></i></div><div class="mcol"><i style="height:86.9%"></i><i class="alt" style="height:84.6%"></i></div><div class="mcol"><i style="height:100%"></i><i class="alt" style="height:86.9%"></i></div><div class="mcol"><i style="height:22.4%"></i><i class="alt" style="height:100%"></i></div><div class="mcol"><i style="height:6.7%"></i><i class="alt" style="height:22.4%"></i></div></div>
+            <div class="mx"><span>’27</span><span>’28</span><span>’29</span><span>’30</span><span>’31</span><span>’32</span></div>
+            <p class="vizcap"><span style="color:var(--accent)">■ Six-year</span><span style="color:var(--gold)">■ Seven-year</span></p>
+            <a class="golink" href="#data" data-open="t-life">Explore the lifecycle dashboard →</a></div>
+          <div class="txt"><p class="meta">Strategic planning · Budget forecasting · Asset lifecycle</p><dl class="pcr"><dt>Challenge</dt><dd>Computer replacement was planned one year at a time, so budgets reacted to aging hardware instead of anticipating it.</dd><dt>My role</dt><dd>Personally built the planning model and its scenarios from the November 2026 inventory export.</dd><dt>Stakeholders</dt><dd>Learning Spaces leadership, budget planners and departmental partners who fund shared spaces.</dd><dt>Constraints</dt><dd>A fixed annual budget, uneven purchase history across 1,309 active machines, and 372 machines already out of warranty.</dd><dt>Approach</dt><dd>Forecast replacements room by room for each summer from 2027 to 2032 using purchase dates, age and warranty status, then compared six-year and seven-year replacement cycles side by side.</dd><dt class="res">Outcome</dt><dd class="res"><b>Leadership can now weigh budget timing against warranty risk.</b> A seven-year cycle defers spending in 2027 (22 replacements instead of 274) but leaves 350 machines out of warranty afterward, versus 98 on a six-year cycle. This is a planning tool; no cycle has been formally adopted yet.</dd></dl></div>
         </div>
       </details>
       <details class="case">
-        <summary><span class="s-title">Managing Campus Printing Infrastructure</span><span class="s-line">Run 5 print servers; data-backed allowance change</span><span class="s-fig"><b>$50→$20</b><small>allowance</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <summary><span class="s-title">Budget Ownership and Procurement</span><span class="s-line">Annual operating budget, purchasing plans and vendor decisions</span><span class="s-fig"><b>$250K</b><small>annual budget</small></span><span class="s-chev" aria-hidden="true"></span></summary>
         <div class="case-body">
-          <div class="viz"><b class="fig">$50→$20</b><p class="figl">printing allowance per student</p><div class="mbars"><div class="mb"><span>Before</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>$50</b></div><div class="mb"><span>Now</span><div class="mbt"><div class="mbf " style="width:40%"></div></div><b>$20</b></div></div><p class="vizcap"><span>Allowance per student, per term</span></p></div>
-          <div class="txt"><p class="meta">Service ownership · PaperCut MF · Windows Server</p><dl class="pcr"><dt>Scope</dt><dd>Five print servers, about 80 printers, and three co-managed regional servers.</dd><dt>Approach</dt><dd>Led print server migration and consolidation, added Web Print redundancy, improved document processing, and corrected color printing billing errors.</dd><dt>Decision</dt><dd>Analyzed two years of printing data showing 87.98% of students used $20 or less per term. Recommended a lower allowance and standardized rates.</dd><dt class="res">Result</dt><dd class="res"><b>Implemented the new $20 allowance and lower printing rates in Fall 2026.</b></dd></dl></div>
+          <div class="viz"><b class="fig">$21,801</b><p class="figl">saved against a competing quote on a 22-seat esports lab (29%)</p><div class="mbars"><div class="mb"><span>Alienware quote</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>$74.4K</b></div><div class="mb"><span>Dell, ordered</span><div class="mbt"><div class="mbf " style="width:70.7%"></div></div><b>$52.6K</b></div></div><p class="figl" style="margin:16px 0 6px">Computers replaced within the annual budget</p><div class="mbars"><div class="mb"><span>2024</span><div class="mbt"><div class="mbf mute" style="width:15.3%"></div></div><b>31</b></div><div class="mb"><span>2025</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>202+</b></div><div class="mb"><span>2026</span><div class="mbt"><div class="mbf mute" style="width:45.5%"></div></div><b>92</b></div></div></div>
+          <div class="txt"><p class="meta">Financial stewardship · Procurement · Vendor management</p><dl class="pcr"><dt>Challenge</dt><dd>One annual budget has to cover computer replacement, TechHub services, paper, equipment and other operating costs, with no gaps in service.</dd><dt>My role</dt><dd>Directly control and manage an approximately $250,000 annual operating budget and prepare each year's purchasing plan.</dd><dt>Stakeholders</dt><dd>Purdue IT leadership, vendors, procurement, and departmental partners that co-fund projects.</dd><dt>Constraints</dt><dd>Multiple funding lines, replacements timed to summer around classes and events, and specialist requirements such as diskless-boot compatibility for the esports lab.</dd><dt>Approach</dt><dd>Prioritize spending from age, warranty and utilization data; compare quotes; plan printer replacements from page counts and monthly volume; and coordinate departmental co-funding where spaces are shared.</dd><dt class="res">Outcome</dt><dd class="res"><b>325+ computers replaced across three annual refreshes (2024–2026) within the budget.</b> For the esports lab, specified comparable Dell Pro Max workstations at $2,392 each instead of a $3,383 Alienware quote. Printer replacements are prioritized by use: 20 lab printers quoted in 2024 and 10 selected in 2025.</dd></dl></div>
         </div>
       </details>
       <details class="case">
-        <summary><span class="s-title">Tracking down Intel 13th and 14th gen failures</span><span class="s-line">Traced Intel 13th/14th gen failures and managed warranty repairs</span><span class="s-fig"><b>49</b><small>machines repaired</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <summary><span class="s-title">Windows 11 Readiness and Capacity Planning</span><span class="s-line">Used readiness scans and usage data to right-size the refresh</span><span class="s-fig"><b>$129,280</b><small>estimated avoided</small></span><span class="s-chev" aria-hidden="true"></span></summary>
         <div class="case-body">
-          <div class="viz"><b class="fig">49</b><p class="figl">failing workstations repaired under Dell warranty</p><div class="dots" style="--c:7" role="img" aria-label="49 of 49 highlighted"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><p class="vizcap"><span>40 processors · 14 main boards</span></p></div>
-          <div class="txt"><p class="meta">Problem management · Vendor management</p><dl class="pcr"><dt>Problem</dt><dd>Computers across campus started blue-screening in September 2024.</dd><dt>Approach</dt><dd>Identified Intel processor instability, coordinated BIOS updates, stress-tested affected systems, and managed warranty repairs.</dd><dt class="res">Result</dt><dd class="res"><b>49 machines repaired in six months</b>, including 40 processors and 14 main boards.</dd></dl></div>
+          <div class="viz"><b class="fig">271 → 143</b><p class="figl">computers replaced after checking each room against its peak use</p><div class="mbars"><div class="mb"><span>Flagged</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>271</b></div><div class="mb"><span>Replaced</span><div class="mbt"><div class="mbf " style="width:52.8%"></div></div><b>143</b></div></div><p class="vizcap"><span>128 fewer purchases, about $129K estimated</span></p></div>
+          <div class="txt"><p class="meta">Capacity planning · Project delivery · Power BI</p><dl class="pcr"><dt>Challenge</dt><dd>Windows 10 support ended on October 14, 2025. A readiness scan flagged 271 computers that couldn't run Windows 11, and the default plan was to replace them all.</dd><dt>My role</dt><dd>Led the readiness assessment and replacement planning; procurement was approved collaboratively.</dd><dt>Stakeholders</dt><dd>Academic departments, Purdue IT endpoint and infrastructure teams, and vendors.</dd><dt>Constraints</dt><dd>A fixed deadline, hardware limits (unsupported processors or no TPM 2.0), and installation windows limited to the summer.</dd><dt>Approach</dt><dd>Built Power BI dashboards from TDX ITAM / Sassafras data showing concurrent use and term patterns, then sized each room to its real peak demand before ordering.</dd><dt class="res">Outcome</dt><dd class="res"><b>Purchased 143 instead of 271 computers (47% fewer), an estimated $129,280 in avoided purchases.</b> Replacements were installed in summer 2025, and the same peak-use method now guides each refresh, with serviceable machines reused wherever possible.</dd></dl></div>
         </div>
       </details>
       <details class="case">
-        <summary><span class="s-title">Redesigning Labs for Modern Learning</span><span class="s-line">Rebuilt a 64-seat lab around 12 computers and BYOD</span><span class="s-fig"><b>~$52K</b><small>avoided</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <summary><span class="s-title">Print Services Consolidation and Allowance Policy</span><span class="s-line">Two-campus PaperCut consolidation and data-backed policy change</span><span class="s-fig"><b>$50→$20</b><small>allowance</small></span><span class="s-chev" aria-hidden="true"></span></summary>
         <div class="case-body">
-          <div class="viz"><b class="fig">~$52K</b><p class="figl">estimated avoided by keeping 12 of 64 computers</p><div class="dots" style="--c:8" role="img" aria-label="12 of 64 highlighted"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><p class="vizcap"><span>12 of 64 seats kept</span></p></div>
-          <div class="txt"><p class="meta">Learning space design · 2026</p><dl class="pcr"><dt>Problem</dt><dd>A lab of 64 aging Windows computers was due for replacement, and usage showed most seats sat empty.</dd><dt>Decision</dt><dd>Reduced 64 workstations to 12 Windows, Mac, and high-performance systems, adding collaborative spaces and the campus's first single-cable BYOD stations.</dd><dt class="res">Result</dt><dd class="res"><b>Opened Spring 2026 and featured in <a href="https://www.pfw.edu/news-center/refurbished-kettler-computer-lab-offers-new-options" target="_blank" rel="noopener">PFW News</a>.</b> Also delivered a ~$56K interior design classroom and 21-seat Mac audio lab.</dd></dl></div>
+          <div class="viz"><b class="fig">87.98%</b><p class="figl">of printing student-terms spent $20 or less (Aug 2024–Apr 2026)</p><div class="mbars"><div class="mb"><span>Before</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>$50</b></div><div class="mb"><span>Fall 2026</span><div class="mbt"><div class="mbf " style="width:40%"></div></div><b>$20</b></div></div><p class="vizcap"><span>Allowance per student, per term</span></p></div>
+          <div class="txt"><p class="meta">Service transition · PaperCut MF · Policy analytics</p><dl class="pcr"><dt>Challenge</dt><dd>Print services had to move to a new directory and consolidate across the Fort Wayne and Northwest campuses, and the student printing allowance needed an evidence-based review.</dd><dt>My role</dt><dd>PaperCut subject-matter expert since 2023. Led print-service configuration, integration and testing after the infrastructure team provisioned the servers, and built the allowance analysis.</dd><dt>Stakeholders</dt><dd>Infrastructure, Identity, Network and Security teams; Purdue Northwest colleagues; and the decision-makers for student fees and policy.</dd><dt>Constraints</dt><dd>Server provisioning and firewall changes belonged to other teams, and service had to continue for about 80 printers and 120 print areas during the move.</dd><dt>Approach</dt><dd>Configured print services, queues, permissions and directory integration; added Web Print capacity and hardened document processing; corrected color-detection billing errors; joined two years of PaperCut records to enrollment data in Power BI.</dd><dt class="res">Outcome</dt><dd class="res"><b>Consolidation completed in August 2026.</b> The analysis informed a multi-stakeholder decision to adopt a $20 allowance and lower rates from Fall 2026, which I implemented. I'm now contributing to the current-state assessment for Purdue-wide print consolidation.</dd></dl></div>
         </div>
       </details>
       <details class="case">
-        <summary><span class="s-title">Smarter IT Procurement</span><span class="s-line">Matched performance with lower-cost workstations</span><span class="s-fig"><b>$21,801</b><small>saved</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <summary><span class="s-title">Learning Space Redesign</span><span class="s-line">Rebuilt a 64-seat lab around 12 computers and BYOD</span><span class="s-fig"><b>12 of 64</b><small>workstations kept</small></span><span class="s-chev" aria-hidden="true"></span></summary>
         <div class="case-body">
-          <div class="viz"><b class="fig">$21,801</b><p class="figl">saved on a 22-seat esports lab</p><div class="mbars"><div class="mb"><span>Alienware quote</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>$74.4K</b></div><div class="mb"><span>Dell, ordered</span><div class="mbt"><div class="mbf " style="width:70.7%"></div></div><b>$52.6K</b></div></div><p class="vizcap"><span>22-seat esports lab</span></p></div>
-          <div class="txt"><p class="meta">Spend and vendor management</p><dl class="pcr"><dt>Scope</dt><dd>Manage approximately $200K in annual equipment planning, procurement, and warranty coordination.</dd><dt>Decision</dt><dd>Selected comparable Dell Pro Max workstations at $2,392 instead of $3,383 Alienware systems.</dd><dt class="res">Result</dt><dd class="res"><b>Reduced workstation costs by 29% without sacrificing performance.</b></dd></dl></div>
+          <div class="viz"><b class="fig">64 → 12</b><p class="figl">fixed workstations, with the rest of the room turned into group study and BYOD space</p><div class="dots" style="--c:8" role="img" aria-label="12 of 64 workstations kept" id="labDots"></div><p class="vizcap"><span>12 of 64 seats kept</span></p></div>
+          <div class="txt"><p class="meta">Space planning · Stakeholder alignment · Project delivery</p><dl class="pcr"><dt>Challenge</dt><dd>Kettler Hall 217 held 64 aging Windows computers laid out for students who didn't carry laptops, and usage data showed most seats sat empty.</dd><dt>My role</dt><dd>Co-designed the space with the senior IT manager for learning spaces and sized the computer area from utilization data.</dd><dt>Stakeholders</dt><dd>Learning Spaces leadership, students, facilities and academic departments.</dd><dt>Constraints</dt><dd>Funded by student technology fees, about 1,600 sq ft, and nearly three years from planning to opening.</dd><dt>Approach</dt><dd>Twelve Windows, Mac and high-performance machines for 3D, CAD and Adobe work, group study seating, and the campus's first single-cable BYOD stations.</dd><dt class="res">Outcome</dt><dd class="res"><b>Opened Spring 2026 and featured in <a href="https://www.pfw.edu/news-center/refurbished-kettler-computer-lab-offers-new-options" target="_blank" rel="noopener">PFW News</a>.</b> Also helped coordinate a ~$56K classroom renewal co-funded by a department, and configured 21 Mac mini workstations for a new audio lab.</dd></dl></div>
+        </div>
+      </details>
+      <details class="case">
+        <summary><span class="s-title">AI-Powered Knowledge Management</span><span class="s-line">Custom GPT and Copilot knowledge base for technicians</span><span class="s-fig"><b>~6</b><small>technicians using it</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <div class="case-body">
+          <div class="viz"><p class="figl" style="margin-bottom:6px">How a technician gets an answer</p><div class="flow"><span>Team procedures and runbooks (OneNote)</span><i></i><span class="k">Custom GPT · Copilot-connected knowledge base</span><i></i><span>Answer checked against documentation and testing</span><i></i><span>Resolution, and the runbook is updated</span></div></div>
+          <div class="txt"><p class="meta">Generative AI · Knowledge management · Technician enablement</p><dl class="pcr"><dt>Challenge</dt><dd>Procedures were spread across many notebooks, so technicians, especially new hires, spent time searching for the right steps.</dd><dt>My role</dt><dd>Designed and built a custom GPT and a knowledge base connected to Microsoft Copilot.</dd><dt>Stakeholders</dt><dd>Technicians and student staff on the learning-spaces team.</dd><dt>Constraints</dt><dd>Answers must match approved procedures, and AI output can't be used without checking.</dd><dt>Approach</dt><dd>Grounded both tools in the team's own procedures, wrote structured prompts, and set a rule that output is validated against official documentation, internal procedures and practical testing before use. Runbooks and help articles are maintained alongside.</dd><dt class="res">Outcome</dt><dd class="res"><b>About six technicians use it for service guidance and troubleshooting.</b> Time savings haven't been measured, so none are claimed.</dd></dl></div>
+        </div>
+      </details>
+      <details class="case">
+        <summary><span class="s-title">Hardware Failure Response and Warranty Recovery</span><span class="s-line">Traced Intel 13th/14th gen failures and managed vendor repairs</span><span class="s-fig"><b>49</b><small>machines repaired</small></span><span class="s-chev" aria-hidden="true"></span></summary>
+        <div class="case-body">
+          <div class="viz"><b class="fig">49</b><p class="figl">failing workstations repaired under Dell warranty</p><div class="dots" style="--c:7" role="img" aria-label="49 of 49 highlighted" id="intelDots"></div><p class="vizcap"><span>40 processors · 14 main boards</span></p></div>
+          <div class="txt"><p class="meta">Problem management · Vendor management</p><dl class="pcr"><dt>Challenge</dt><dd>Lab and classroom computers across campus started blue-screening in September 2024.</dd><dt>My role</dt><dd>Led diagnosis, remediation and warranty case management.</dd><dt>Stakeholders</dt><dd>Dell, instructors and Purdue IT endpoint teams.</dd><dt>Constraints</dt><dd>Classes were in session, and repairs depended on the vendor's depot and warranty process.</dd><dt>Approach</dt><dd>Identified Intel processor instability, coordinated BIOS updates, stress-tested affected systems, and managed Dell depot and warranty cases.</dd><dt class="res">Outcome</dt><dd class="res"><b>49 machines repaired in six months</b>, including 40 processors and 14 main boards.</dd></dl></div>
         </div>
       </details>
     </div>
+
     <h3 class="more-h">Also</h3>
     <div class="more" id="more">
       <div class="item" data-lenses="projects analytics"><h4>Open computer lab map</h4><p>An interactive map that helps students find open labs, <a href="https://www.pfw.edu/sites/default/files/documents-2026/04/labMap.html" target="_blank" rel="noopener">published on pfw.edu</a>.</p></div>
@@ -502,18 +553,19 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
   <div class="in">
     <div class="sec-h">
       <div><span class="n">02 · Dashboards</span><h2 id="data-h">Performance and Analytics</h2></div>
-      <p>Interactive dashboards recreated from Power BI models. Explore service performance, printing, and device fleet utilization.</p>
+      <p>Interactive dashboards recreated from my Power BI models and lifecycle planning workbook. Each one supported a service, policy or investment decision.</p>
     </div>
     <div class="dtabs" role="tablist" aria-label="Dashboard views">
       <button class="dtab" role="tab" id="t-svc" aria-controls="p-svc" aria-selected="true"><span class="dt">Service desk</span><span class="dd">Tickets and SLA by semester</span></button>
       <button class="dtab" role="tab" id="t-prt" aria-controls="p-prt" aria-selected="false"><span class="dt">Printing allowance</span><span class="dd">Student print use vs. allowance</span></button>
       <button class="dtab" role="tab" id="t-lab" aria-controls="p-lab" aria-selected="false"><span class="dt">Fleet right-sizing</span><span class="dd">Device count vs. peak use</span></button>
+      <button class="dtab" role="tab" id="t-life" aria-controls="p-life" aria-selected="false"><span class="dt">Lifecycle planning</span><span class="dd">Six- vs seven-year replacement</span></button>
     </div>
 
     <div class="panel" role="tabpanel" id="p-svc" aria-labelledby="t-svc">
-      <p class="takeaway-box"><b>Takeaway</b>Easier reporting raised ticket volume 3.5×, while standardized ticketing pushed SLA misses below the 5% target.</p>
+      <p class="takeaway-box"><b>Takeaway</b>Ticket volume grew 3.5× while the share of tickets missing SLA fell below the 5% target. Several changes happened over the same period, so no single one is credited with the trend.</p>
       <div class="ph">
-        <p>Since October 2023, ticket volume has increased while SLA misses have steadily declined. TeamDynamix data, September 2023 to May 2026. Select a semester to see its detail.</p>
+        <p>Since October 2023, ticket volume has grown while the share of tickets missing SLA has steadily declined. TeamDynamix data, September 2023 to May 2026. Select a semester to see its detail.</p>
         <button class="opt" type="button" id="svcAll" aria-pressed="true">All semesters</button>
       </div>
       <div class="stats" id="svcStats"></div>
@@ -529,7 +581,7 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
           <div class="xl" id="slaX"></div>
         </div>
       </div>
-      <p class="note">Fall 2023–2025: ticket volume increased from 57 to 201 while SLA misses fell from 28.1% to 2%. Spring 2026 reached 0.7%.</p>
+      <p class="note">Fall 2023 to Fall 2025: tickets per fall semester grew from 57 to 201 while the share missing SLA fell from 28.1% to 2.0%. Spring 2026 reached 0.7%.</p>
       <div class="chart">
         <h4>What changed, and when</h4>
         <ol class="tl">
@@ -539,6 +591,7 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
           <li><span class="tl-when">Fall 2025</span><b>Quick Ticket QR intake launched</b><span class="mid">201 tickets · 2.0% missed</span></li>
           <li><span class="tl-when">Spring 2026</span><b>Inside the 5% target all semester</b><span class="mid">153 tickets · 0.7% missed</span></li>
         </ol>
+        <p class="small mid">Milestones are shown alongside the results for context, not as proof of cause.</p>
       </div>
       <div class="chart">
         <h4 id="chanTitle">How requests reached us</h4>
@@ -548,7 +601,7 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
     </div>
 
     <div class="panel" role="tabpanel" id="p-prt" aria-labelledby="t-prt" hidden>
-      <p class="takeaway-box"><b>Takeaway</b>Most students print far less than their allowance. A $20 allowance covers about 88% of student needs for the semester, and no college average exceeds the suggested $20 allowance.</p>
+      <p class="takeaway-box"><b>Takeaway</b>Most students print far less than their allowance. In the analyzed sample, 87.98% of printing student-terms spent $20 or less, and no college's average spend exceeded $20.</p>
       <div class="ph">
         <p>PaperCut print records joined to enrollment, August 2024 to April 2026, to test whether a $20 allowance would cover most students.</p>
         <div class="opts" role="group" aria-label="Term" id="termSeg">
@@ -587,8 +640,8 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
       <div class="stats">
         <div class="stat"><b>1,280</b><span>Windows 10 computers scanned</span></div>
         <div class="stat"><b>271</b><span>couldn't run Windows 11</span></div>
-        <div class="stat"><b>143</b><span>actually replaced</span></div>
-        <div class="stat"><b>128</b><span>never bought, about $129K</span></div>
+        <div class="stat"><b>143</b><span>replaced</span></div>
+        <div class="stat"><b>128</b><span>not purchased, about $129K estimated</span></div>
       </div>
       <p class="note">The scan said 271 machines had to go. Before ordering, each room was checked against its busiest moment. Rooms that never filled up didn't need every seat back, and the order came in 128 computers smaller.</p>
       <div class="g2">
@@ -600,10 +653,10 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
           <p class="small mid">Replacing all 271 one-for-one was the default. The usage data here is why 128 of them were never bought.</p>
         </div>
         <div class="chart">
-          <h4>Residence halls, summer 2024: 15 machines retired, not replaced</h4>
+          <h4>Residence halls: 15 machines retired, not replaced</h4>
           <p class="sub">Machines due for replacement in each area, compared with the most ever in use at once</p>
           <div id="hallBars" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:6px 22px"></div>
-          <p class="small mid">In 9 of 14 areas, no more than two people were ever logged in. Retiring 15 machines avoided about $18,600 in estimated lifecycle cost.</p>
+          <p class="small mid">In 9 of 14 areas, no more than two people were ever logged in at once. Retiring 15 machines avoided an estimated $18,600 in lifecycle cost, a separate estimate from the Windows 11 figure.</p>
         </div>
       </div>
       <div class="chart">
@@ -632,10 +685,41 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
           <div class="xl" id="weekX"></div>
         </div>
       </div>
+      <button type="button" class="dnext" data-go="t-life">Next dashboard: Lifecycle planning <span aria-hidden="true">→</span></button>
+    </div>
+
+
+    <div class="panel" role="tabpanel" id="p-life" aria-labelledby="t-life" hidden>
+      <p class="takeaway-box"><b>Takeaway</b>A seven-year cycle defers spending in 2027 but leaves far more of the fleet out of warranty; a six-year cycle spends earlier and keeps warranty exposure low.</p>
+      <div class="ph">
+        <p>Replacement forecast for 1,309 active computers, built room by room from the November 2026 inventory export. Select a strategy to see its yearly load.</p>
+        <div class="opts" role="group" aria-label="Lifecycle strategy" id="cycSeg">
+          <button class="opt" type="button" data-c="both" aria-pressed="true">Compare</button>
+          <button class="opt" type="button" data-c="six" aria-pressed="false">Six-year</button>
+          <button class="opt" type="button" data-c="seven" aria-pressed="false">Seven-year</button>
+        </div>
+      </div>
+      <div class="stats" id="cycStats"></div>
+      <div class="g2">
+        <div class="chart">
+          <h4>Replacements per summer</h4>
+          <div class="legend"><span><i style="background:var(--accent)"></i>Six-year cycle</span><span><i style="background:var(--gold)"></i>Seven-year cycle</span></div>
+          <div class="cols" id="cycCols" role="img" aria-label="Replacements per summer for each lifecycle strategy"></div>
+          <div class="xl" id="cycX"></div>
+        </div>
+        <div class="chart">
+          <h4>Warranty exposure</h4>
+          <p class="sub">Machines out of warranty today, and after the summer 2027 replacements</p>
+          <div id="warBars" style="display:flex;flex-direction:column;gap:9px"></div>
+          <p class="small mid">Fewer machines out of warranty means fewer repairs paid outside a vendor contract and less risk of unplanned failures.</p>
+        </div>
+      </div>
+      <p class="note" id="cycNote"></p>
+      <p class="small mid">A forecast and planning tool. No funding decision or lifecycle strategy has been formally adopted.</p>
       <button type="button" class="dnext" data-go="t-svc">Next dashboard: Service desk <span aria-hidden="true">→</span></button>
     </div>
 
-    <p class="foot">Sources: TeamDynamix · PaperCut · enrollment · TDX ITAM (Sassafras) · LabStats. Ticket figures are team totals. Multi-term printing counts are student-terms, not unique people.</p>
+    <p class="foot">Sources: TeamDynamix · PaperCut · enrollment · TDX ITAM (Sassafras) · LabStats · November 2026 inventory export. Ticket figures are team totals. Multi-term printing counts are student-terms, not unique people.</p>
   </div>
 </section>
 
@@ -672,24 +756,28 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
     </div>
     <div class="two">
       <ol class="list">
-        <li><span class="when">2023 – now</span><span><b>IT Lab Administrator</b><span>Purdue Information Technology, Fort Wayne. Joined as IT Lab Operations Supervisor; retitled in May 2025.</span></span></li>
+        <li><span class="when">2023 – now</span><span><b>IT Lab Administrator</b><span>Purdue IT, Fort Wayne. Joined as IT Lab Operations Supervisor; retitled in May 2025. Leads the learning-spaces support team, operating budget, technology lifecycle and print services.</span></span></li>
         <li><span class="when">2021 – 2023</span><span><b>IT Technician Associate</b><span>Purdue IT. Tier 1 and 2 support, imaging, incidents and requests in TeamDynamix and ServiceNow.</span></span></li>
-        <li><span class="when">2021</span><span><b>IT Intern</b><span>Ultra Clean Technology.</span></span></li>
+        <li><span class="when">2021</span><span><b>IT Intern</b><span>Ultra Clean Technology. Requirements and data for an IT contract consolidation effort.</span></span></li>
         <li><span class="when">2017 – 2021</span><span><b>Help desk, student services and customer roles</b><span>PFW IT Help Desk, Ivy Tech enrollment, HP brand ambassador, hotel customer care.</span></span></li>
       </ol>
       <div>
         <ul class="list creds">
-          <li><span>ITIL 4 Practice Manager</span><span>2025</span></li>
-          <li><span>ITIL 4 Specialist: Create, Deliver and Support</span><span>2025</span></li>
-          <li><span>ITIL 4 Specialist: Collaborate, Assure and Improve</span><span>2024</span></li>
-          <li><span>ITIL 4 Foundation</span><span>2022</span></li>
-          <li><span>CompTIA Project+</span><span>renewed to 2028</span></li>
-          <li><span>B.S. Information Technology, IT Management and Consulting</span><span>Purdue Global</span></li>
-          <li><span>A.A.S. Software Development<br><small class="mid">Includes Java Application Development Technical Certificate, Web Application Development Certificate, Software Development Technical Certificate and Web Foundations Associate</small></span><span>Ivy Tech · 2021</span></li>
+          <li data-cert="itil-pm"><span>ITIL 4 Practice Manager<br><small class="mid">PeopleCert · valid to Feb 2028</small></span><span>2025</span></li>
+          <li data-cert="itil-cds"><span>ITIL 4 Specialist: Create, Deliver and Support<br><small class="mid">PeopleCert · valid to Feb 2028</small></span><span>2025</span></li>
+          <li data-cert="itil-cai"><span>ITIL 4 Specialist: Collaborate, Assure and Improve<br><small class="mid">PeopleCert · valid to Nov 2027</small></span><span>2024</span></li>
+          <li data-cert="itil-f"><span>ITIL 4 Foundation<br><small class="mid">PeopleCert · valid to Nov 2027</small></span><span>2022</span></li>
+          <li data-cert="project-plus"><span>CompTIA Project+<br><small class="mid">First earned 2020</small></span><span>renewed to 2028</span></li>
+          <li><span>Supervisor for Success</span><span>Purdue · 2022</span></li>
+          <li><span>B.S. Information Technology, IT Management and Consulting<br><small class="mid">Magna cum laude</small></span><span>Purdue Global</span></li>
+          <li><span>A.A.S. Software Development<br><small class="mid">Includes Java Application Development Technical Certificate, Web Application Development Certificate, Software Development Technical Certificate and Web Foundations Associate</small></span><span>Ivy Tech</span></li>
           <li><span>Microsoft Technology Associate: Software Development Fundamentals</span><span>2020</span></li>
           <li><span>Microsoft Technology Associate: Web Development Fundamentals</span><span>2020</span></li>
         </ul>
-        <p class="tools">Familiar with the software development lifecycle and Agile and Scrum methods.</p>
+        <p class="tools">Certificate numbers for verification are available on request. Familiar with the software development lifecycle and Agile and Scrum methods.</p>
+        <div class="docs">
+          <a class="doc" href="docs/Majed-Maktari-CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6M9 15l3 3 3-3"/></svg><span><b>Download CV</b><small>PDF · one page</small></span></a>
+        </div>
       </div>
     </div>
   </div>
@@ -697,13 +785,13 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
 
 <section class="end" id="contact" aria-labelledby="end-h">
   <div class="in">
-    <p class="label">Open to IT operations, systems administration, and service delivery leadership roles. Remote or relocation.</p>
-    <h2 id="end-h">Let's improve your IT operations.</h2>
+    <p class="label">Open to IT leadership, project and program management, and service delivery roles. Remote or relocation.</p>
+    <h2 id="end-h">Let's talk about your next IT initiative.</h2>
     <button class="bigmail" id="copyEmail2" type="button">maktarimajed@gmail.com</button>
-    <div class="cta-row" style="margin-top:4px"><a class="btn line" href="https://www.linkedin.com/in/majedmaktari/" target="_blank" rel="noopener">LinkedIn</a><span class="ok" id="copied2" aria-live="polite"></span></div>
+    <div class="cta-row" style="margin-top:4px"><a class="btn line" href="https://www.linkedin.com/in/majedmaktari/" target="_blank" rel="noopener">LinkedIn</a><a class="btn line" href="docs/Majed-Maktari-CV.pdf" download>Download CV</a><span class="ok" id="copied2" aria-live="polite"></span></div>
   </div>
 </section>
-<footer><div class="in"><span>Dollar amounts are estimated avoided costs or savings against quotes. Results were achieved with partner teams.</span><span>This site uses Google Analytics and Microsoft Clarity to understand how visitors use it. © 2026 Majed Maktari</span></div></footer>
+<footer><div class="in"><span>Dollar amounts are estimated avoided costs or savings against quotes, each shown on its own and never added together. Results were achieved with partner teams.</span><span>This site uses Google Analytics and Microsoft Clarity to understand how visitors use it. © 2026 Majed Maktari</span></div></footer>
 
 <script>
 (function(){
@@ -797,10 +885,10 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
       '<div class="stat"><b>'+k(d.en)+'</b><span>enrolled student-terms</span></div>'+
       '<div class="stat"><b>'+d.ad.toFixed(1)+'%</b><span>printed at least once</span></div>'+
       '<div class="stat"><b>$'+d.med.toFixed(2)+'</b><span>median spend (avg $'+d.avg.toFixed(2)+')</span></div>'+
-      '<div class="stat"><b>'+d.w20.toFixed(2)+'%</b><span>of printers within $20</span></div>';
+      '<div class="stat"><b>'+d.w20.toFixed(2)+'%</b><span>of printing student-terms within $20</span></div>';
     $('spendCols').innerHTML=SP.map(function(s,i){var v=d.r[i],inn=s[1]<=a;if(inn)cov+=v;
       return '<div class="colb'+(inn?' on':'')+'"><span class="v">'+v.toFixed(1)+'%</span><span class="bar" style="height:'+(v/85*100)+'%"></span></div>';}).join('');
-    $('allowText').innerHTML='At $'+a+' a term, about '+cov.toFixed(1)+'% of students who printed in '+d.label+' would have been fully covered.'+(a===20?' $20 is the recommended allowance, in place from Fall 2026.':'');
+    $('allowText').innerHTML='At $'+a+' a term, about '+cov.toFixed(1)+'% of printing student-terms in '+d.label+' would have been fully covered.'+(a===20?' $20 is the allowance adopted from Fall 2026.':'');
     var mx=Math.max(20,Math.max.apply(null,d.c));
     $('collegeBars').innerHTML=COL.map(function(c,i){
       return '<div class="hb"><span class="l">'+c+'</span><div class="t"><div class="f" style="width:'+(d.c[i]/mx*100)+'%"></div></div><span class="n">$'+d.c[i].toFixed(2)+'</span></div>';}).join('');
@@ -857,6 +945,48 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
       navLinks.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
     ['work','data','recognition','background','contact'].forEach(function(id){var el=$(id);if(el)io.observe(el);});
   }
+
+  /* case-study dots */
+  $('labDots').innerHTML=Array.from({length:64},function(_,i){return '<i'+(i<12?' class="on"':'')+'></i>';}).join('');
+  $('intelDots').innerHTML=Array.from({length:49},function(){return '<i class="on"></i>';}).join('');
+
+  /* lifecycle planning dashboard */
+  var YRS=['2027','2028','2029','2030','2031','2032'],SIX=[274,291,299,344,77,23],SEV=[22,252,291,299,344,77],cyc='both';
+  function tot(a){return a.reduce(function(x,y){return x+y;},0);}
+  function renderCyc(){
+    $('cycCols').innerHTML=YRS.map(function(y,i){
+      var h='<div class="cyc">';
+      if(cyc!=='seven')h+='<div class="colb on"><span class="v">'+SIX[i]+'</span><span class="bar" style="height:'+(SIX[i]/344*86)+'%"></span></div>';
+      if(cyc!=='six')h+='<div class="colb alt"><span class="v">'+SEV[i]+'</span><span class="bar" style="height:'+(SEV[i]/344*86)+'%"></span></div>';
+      return h+'</div>';
+    }).join('');
+    var st='<div class="stat"><b>1,309</b><span>active computers forecast</span></div><div class="stat"><b>372</b><span>out of warranty today</span></div>';
+    if(cyc==='both')st+='<div class="stat"><b>274 vs 22</b><span>summer 2027 replacements, six- vs seven-year</span></div><div class="stat"><b>98 vs 350</b><span>out of warranty after summer 2027</span></div>';
+    else{var six=cyc==='six',a=six?SIX:SEV;
+      st+='<div class="stat"><b>'+a[0]+'</b><span>replacements in summer 2027</span></div><div class="stat"><b>'+(six?98:350)+'</b><span>out of warranty after summer 2027</span></div><div class="stat"><b>'+tot(a).toLocaleString()+'</b><span>replacements forecast, 2027–2032</span></div>';}
+    $('cycStats').innerHTML=st;
+    var W=[['Today',372,''],['Six-year, after 2027',98,''],['Seven-year, after 2027',350,'']];
+    $('warBars').innerHTML=W.filter(function(w){return cyc==='both'||w[0]==='Today'||(cyc==='six')===(w[0].indexOf('Six')===0);}).map(function(w){
+      return '<div class="hb"><span class="l">'+w[0]+'</span><div class="t"><div class="f'+(w[0]==='Today'?' mute':'')+'" style="width:'+(w[1]/372*100)+'%;'+(w[0].indexOf('Seven')===0?'background:var(--gold)':'')+'"></div></div><span class="n">'+w[1]+'</span></div>';}).join('');
+    $('cycNote').textContent=cyc==='six'?'Six-year cycle: '+tot(SIX).toLocaleString()+' replacements over six summers, heaviest from 2027 to 2030, with 98 machines left out of warranty after summer 2027.':
+      cyc==='seven'?'Seven-year cycle: '+tot(SEV).toLocaleString()+' replacements over six summers with a light 2027, but 350 machines stay out of warranty after summer 2027 and the peak shifts to 2031.':
+      'Both strategies peak at 344 replacements in a single summer, but in different years. The choice is about timing and warranty risk, not avoiding the cost.';
+  }
+  $('cycX').innerHTML=YRS.map(function(y){return '<span>Summer ’'+y.slice(2)+'</span>';}).join('');
+  var cycBtns=[].slice.call(document.querySelectorAll('#cycSeg .opt'));
+  cycBtns.forEach(function(b){b.addEventListener('click',function(){pressed(cycBtns,b);cyc=b.getAttribute('data-c');renderCyc();});});
+  renderCyc();
+
+  /* links inside case studies that open a dashboard tab */
+  [].forEach.call(document.querySelectorAll('[data-open]'),function(a){a.addEventListener('click',function(e){
+    e.preventDefault();var t=$(a.getAttribute('data-open'));showTab(t);
+    var top=document.querySelector('.dtabs').getBoundingClientRect().top+scrollY-90;scrollTo({top:top,behavior:'smooth'});
+  });});
+
+  /* certification verification links: paste each badge or verification URL here and a "Verify" link appears */
+  var CERT_LINKS={'itil-pm':'','itil-cds':'','itil-cai':'','itil-f':'','project-plus':''};
+  [].forEach.call(document.querySelectorAll('[data-cert]'),function(li){var u=CERT_LINKS[li.getAttribute('data-cert')];
+    if(u){var a=document.createElement('a');a.className='verify';a.href=u;a.target='_blank';a.rel='noopener';a.textContent='Verify ↗';li.firstElementChild.insertBefore(a,li.firstElementChild.querySelector('br'));}});
 
   var exp=document.getElementById('expandAll');
   if(exp){exp.addEventListener('click',function(){
