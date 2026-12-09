@@ -439,6 +439,24 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
 .ldet{margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--tile)}
 .ldet summary{cursor:pointer;font-weight:600;color:var(--accent)}
 .ldet .tw{overflow-x:auto}
+/* case study pop-up */
+.cgrid .c-foot .s-chev{transform:rotate(-45deg)}
+html.dlg-open{overflow:hidden}
+.cdlg{width:min(1040px,94vw);max-height:90vh;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--tile);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.25);overflow:hidden;display:none;flex-direction:column}
+.cdlg[open]{display:flex}
+.cdlg::backdrop{background:rgba(12,20,15,.55)}
+.cdlg-h{display:flex;align-items:flex-start;gap:14px;padding:20px 22px 16px;border-bottom:1px solid var(--line)}
+.cdlg-h .c-ico{margin:0;flex:none}
+.cdlg-ht{flex:1;min-width:0}
+.cdlg-ht h3{font-size:1.25rem;line-height:1.2}
+.cdlg-w{font-size:.8rem;color:var(--light);margin-top:2px}
+.cdlg .c-x{position:static;flex:none}
+.cdlg-b{overflow-y:auto;flex:1;overscroll-behavior:contain}
+.cdlg-b .case-body{display:grid}
+.cdlg-nav{display:flex;justify-content:space-between;gap:10px;padding:12px 18px;border-top:1px solid var(--line)}
+.cdlg-btn{font-size:.84rem;font-weight:600;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--tile);cursor:pointer;max-width:48%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cdlg-btn:hover,.cdlg-btn:focus-visible{border-color:var(--accent)}
+@media (max-width:760px){.cdlg{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;margin:0}.cdlg-b .case-body{grid-template-columns:1fr}.cdlg .pcr{grid-template-columns:1fr;gap:2px}.cdlg .pcr dd{margin-bottom:8px}}
 /* open cards expand in place, inside their own column */
 .cgrid .case-body{grid-template-columns:1fr}
 .cgrid .viz{border-right:0;border-bottom:1px solid var(--line)}
@@ -528,7 +546,6 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
       <div><span class="n">01 · Selected work</span><h2 id="work-h">Featured strategic initiatives</h2></div>
       <p>Each card shows the outcome and dates. Open one for the challenge, my role, stakeholders, constraints and approach, with a link to its dashboard where there is one.</p>
     </div>
-    <div class="case-tools"><button type="button" class="expand-all" id="expandAll" aria-expanded="false">Expand all</button></div>
     <div id="cases" class="cgrid">
       <details class="case" data-lenses="it-management projects analytics">
         <summary><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><span class="s-title">Lifecycle Strategy</span><span class="c-met"><b>1,309</b> computers planned to 2032</span><span class="c-out">Gives leadership a six-year forecast that weighs budget timing against warranty risk.</span><span class="c-foot"><span class="c-when"><span class="c-date">Nov 2026</span></span><span class="s-chev" aria-hidden="true"></span></span></summary>
@@ -860,6 +877,11 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
   </div>
 </section>
 </main>
+<dialog id="caseDlg" class="cdlg" aria-labelledby="cdlgT">
+  <div class="cdlg-h"><span class="c-ico" id="cdlgIco" aria-hidden="true"></span><div class="cdlg-ht"><h3 id="cdlgT"></h3><p class="c-met" id="cdlgM"></p><p class="cdlg-w" id="cdlgW"></p></div><button type="button" class="c-x cdlg-x" aria-label="Close"></button></div>
+  <div class="cdlg-b"></div>
+  <div class="cdlg-nav"><button type="button" class="cdlg-btn" id="cdlgPrev"></button><button type="button" class="cdlg-btn" id="cdlgNext"></button></div>
+</dialog>
 <footer><div class="in"><span>Dollar amounts are estimated avoided costs or savings against quotes, each shown on its own and never added together. Results were achieved with partner teams.</span><span>This site uses Google Analytics and Microsoft Clarity to understand how visitors use it. © 2026 Majed Maktari</span></div></footer>
 
 <script>
@@ -1057,42 +1079,39 @@ button.colb:hover::after,button.colb:focus-visible::after{opacity:1}
 
   /* links inside case studies that open a dashboard tab */
   [].forEach.call(document.querySelectorAll('[data-open]'),function(a){a.addEventListener('click',function(e){
-    e.preventDefault();var t=$(a.getAttribute('data-open'));showTab(t);
+    e.preventDefault();var dl=$('caseDlg');if(dl&&dl.open)dl.close();var t=$(a.getAttribute('data-open'));showTab(t);
     if(a.getAttribute('data-unit')){var ub=document.querySelector('#cycUnit [data-u="'+a.getAttribute('data-unit')+'"]');if(ub)ub.click();}
     var top=document.querySelector('.dtabs').getBoundingClientRect().top+scrollY-90;scrollTo({top:top,behavior:'smooth'});
   });});
 
 
-  /* close buttons inside each open case study */
+  /* case studies open in a pop-up window; the card grid never moves */
   var X='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-  var bulk=false;
-  function syncExp(){var e=document.getElementById('expandAll');if(!e)return;var all=[].every.call(document.querySelectorAll('details.case'),function(d){return d.open;});e.setAttribute('aria-expanded',all);e.textContent=all?'Collapse all':'Expand all';}
-  [].forEach.call(document.querySelectorAll('details.case'),function(d){
-    var t=d.querySelector('.s-title'),name=t?t.textContent:'case study',sm=d.querySelector('summary');
-    function close(){d.open=false;var r=sm.getBoundingClientRect();if(r.top<70)scrollTo({top:r.top+scrollY-90,behavior:'smooth'});sm.focus({preventScroll:true});}
-    var x=document.createElement('button');x.type='button';x.className='c-x';x.setAttribute('aria-label','Close '+name);x.innerHTML=X;x.addEventListener('click',close);
-    var bar=document.createElement('div');bar.className='c-closebar';
-    var c=document.createElement('button');c.type='button';c.className='c-close';c.setAttribute('aria-label','Close '+name);c.innerHTML='Close '+X;c.addEventListener('click',close);
-    bar.appendChild(c);d.insertBefore(x,d.querySelector('.case-body'));d.appendChild(bar);
-    sm.addEventListener('click',function(){d._top=sm.getBoundingClientRect().top;});
-    d.addEventListener('toggle',function(){
-      syncExp();
-      if(!d.open||bulk)return;
-      /* one case study at a time: close the others and bring this one to the top of its grid */
-      /* one case study at a time: close the others and keep the clicked card where it was on screen */
-      var before=d._top!=null?d._top:sm.getBoundingClientRect().top;d._top=null;
-      [].forEach.call(document.querySelectorAll('details.case'),function(o){if(o!==d&&o.open)o.open=false;});
-      var shift=sm.getBoundingClientRect().top-before;
-      if(Math.abs(shift)>1)scrollTo({top:scrollY+shift,behavior:'instant'});
-    });
-  });
-
-  var exp=document.getElementById('expandAll');
-  if(exp){exp.addEventListener('click',function(){
-    var open=exp.getAttribute('aria-expanded')!=='true';
-    bulk=true;[].forEach.call(document.querySelectorAll('details.case'),function(d){d.open=open;});setTimeout(function(){bulk=false;},100);
-    exp.setAttribute('aria-expanded',open);exp.textContent=open?'Collapse all':'Expand all';
-  });}
+  var dlg=$('caseDlg'),cases=[].slice.call(document.querySelectorAll('details.case')),cur=null;
+  if(dlg&&dlg.showModal){
+    dlg.querySelector('.cdlg-x').innerHTML=X;
+    function back(){if(!cur)return;var body=dlg.querySelector('.cdlg-b .case-body');if(body)cur.appendChild(body);}
+    function show(d){
+      back();cur=d;var sm=d.querySelector('summary');
+      $('cdlgIco').innerHTML=sm.querySelector('.c-ico').innerHTML;
+      $('cdlgT').textContent=sm.querySelector('.s-title').textContent;
+      $('cdlgM').innerHTML=sm.querySelector('.c-met').innerHTML;
+      var w=sm.querySelector('.c-date');$('cdlgW').textContent=w?w.textContent:'';
+      dlg.querySelector('.cdlg-b').appendChild(d.querySelector('.case-body'));
+      var i=cases.indexOf(d);
+      $('cdlgPrev').textContent='← '+cases[(i-1+cases.length)%cases.length].querySelector('.s-title').textContent;
+      $('cdlgNext').textContent=cases[(i+1)%cases.length].querySelector('.s-title').textContent+' →';
+      dlg.querySelector('.cdlg-b').scrollTop=0;dlg.scrollTop=0;
+      if(!dlg.open){document.documentElement.classList.add('dlg-open');dlg.showModal();}
+    }
+    cases.forEach(function(d){d.querySelector('summary').addEventListener('click',function(e){e.preventDefault();show(d);});});
+    function step(k){var i=cases.indexOf(cur);show(cases[(i+k+cases.length)%cases.length]);}
+    $('cdlgPrev').addEventListener('click',function(){step(-1);});
+    $('cdlgNext').addEventListener('click',function(){step(1);});
+    dlg.querySelector('.cdlg-x').addEventListener('click',function(){dlg.close();});
+    dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+    dlg.addEventListener('close',function(){var d=cur;back();cur=null;document.documentElement.classList.remove('dlg-open');if(d)d.querySelector('summary').focus({preventScroll:true});});
+  }
 })();
 </script>
 </body>
