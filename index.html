@@ -25,24 +25,24 @@
 <title>Majed Maktari | IT Leadership, Project Management &amp; Service Delivery</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,62..125,300..800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: full-width bands. A deep forest hero states the thesis with a real chart, case studies each carry their own small visual, the dashboards prove it, and a dark band carries what colleagues say. */
 :root{
-  --paper:#eef1e8; --tile:#fbfcf8; --ink:#1a2a1f; --mid:#4f5c50; --light:#636e62; --line:#d3dacc; --hair:#e2e8dc;
-  --accent:#2f6b45; --gold:#b9781f; --goldt:#8a5a14; --warn:#b0612a; --ok:#6b8a2a; --bar:#c3cbb9;
-  --band:#173023; --band2:#1f3d2c; --bink:#eef3e8; --bmid:#a8baa9; --bline:#2f4c3b; --bacc:#9fd3a7; --bgold:#e8b665;
-  --f:"Archivo","Helvetica Neue",Arial,sans-serif; --q:"Newsreader",Georgia,serif;
+  --paper:#f7f5ef; --tile:#fffefb; --ink:#252c28; --mid:#515b54; --light:#636c65; --line:#d8d5c9; --hair:#eae7dc;
+  --accent:#315746; --gold:#c5a36a; --goldt:#785a22; --warn:#a67c34; --ok:#315746; --bar:#c2c9bd;
+  --band:#16382b; --band2:#1f4637; --bink:#f7f5ef; --bmid:#bccabf; --bline:#3a5c4d; --bacc:#d8c096; --bgold:#c5a36a;
+  --f:"Public Sans","Helvetica Neue",Arial,sans-serif; --d:"Newsreader",Georgia,serif; --q:var(--d);
   --pad:max(16px,env(safe-area-inset-left,0px));
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --paper:#111713; --tile:#172019; --ink:#e3e9dc; --mid:#a2ad9b; --light:#8e9888; --line:#2b352d; --hair:#1f2822;
-  --accent:#8cc29a; --gold:#e0a85a; --goldt:#e0a85a; --warn:#d8925a; --ok:#b3cc78; --bar:#3a443b;
-  --band:#0c1810; --band2:#132519; --bline:#24392b; color-scheme:dark}}
+  --paper:#111a15; --tile:#16211b; --ink:#ece9df; --mid:#b4bbb0; --light:#9ba49a; --line:#33423a; --hair:#1f2c25;
+  --accent:#a4c4b0; --gold:#c5a36a; --goldt:#d3b47f; --warn:#c5a36a; --ok:#a4c4b0; --bar:#46574d;
+  --band:#0e261d; --band2:#15342a; --bline:#2b4a3d; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --paper:#111713; --tile:#172019; --ink:#e3e9dc; --mid:#a2ad9b; --light:#8e9888; --line:#2b352d; --hair:#1f2822;
-  --accent:#8cc29a; --gold:#e0a85a; --goldt:#e0a85a; --warn:#d8925a; --ok:#b3cc78; --bar:#3a443b;
-  --band:#0c1810; --band2:#132519; --bline:#24392b; color-scheme:dark}
+  --paper:#111a15; --tile:#16211b; --ink:#ece9df; --mid:#b4bbb0; --light:#9ba49a; --line:#33423a; --hair:#1f2c25;
+  --accent:#a4c4b0; --gold:#c5a36a; --goldt:#d3b47f; --warn:#c5a36a; --ok:#a4c4b0; --bar:#46574d;
+  --band:#0e261d; --band2:#15342a; --bline:#2b4a3d; color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{background:var(--paper);color:var(--ink);font-family:var(--f);font-size:clamp(.98rem,.95rem + .15vw,1.05rem);line-height:1.6;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
@@ -509,6 +509,240 @@ html.dlg-open{overflow:hidden}
 .heroviz .hcap{max-width:none}
 .ldet .tl{margin-top:16px}
 .src .foot{margin-top:10px}
+
+/* ===== Executive editorial redesign: forest, sage, gold, ivory =====
+   Ruled columns and tables replace cards; serif display type; numbers carry the hierarchy. */
+.fig,.heroviz .big,.total b,.opsrow b,.slapair b,.stat b,.slider output,.cited b,.impact .cited b,.end .bigmail,.bighead .fig,.viz .fig{font-family:var(--d);font-stretch:normal;font-weight:400;letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+h1,h2,.cdlg-ht h3{font-family:var(--d);font-weight:400;letter-spacing:-.022em}
+h3,h4{letter-spacing:-.005em;font-weight:600}
+:focus-visible{outline-color:var(--accent)}
+.mast :focus-visible,.hero :focus-visible,.rec :focus-visible,.end :focus-visible{outline-color:var(--bgold)}
+.in{max-width:1240px}
+.sec{padding-block:clamp(60px,9vw,128px)}
+.sec-h{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px 56px;align-items:end;margin-bottom:clamp(30px,4vw,56px)}
+.sec-h h2{font-size:clamp(2.3rem,1.5rem + 3vw,4rem);line-height:1.02}
+.sec-h p{max-width:46ch}
+.btn,.dnext,.cdlg-btn,.toast{border-radius:2px}
+
+/* masthead */
+.mast .in{padding-block:14px}
+.mast b{font-family:var(--d);font-weight:500;font-size:1.2rem}
+.mast nav a,.mast nav a:hover,.mast nav a.on{background:none;border-radius:0}
+.mast nav a{padding:8px 2px;margin-inline:9px;border-bottom:1px solid transparent}
+.mast nav a.on{border-color:var(--bgold)}
+
+/* opening */
+.hero .in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 32px;align-items:start;padding-block:clamp(44px,6.5vw,92px) 0}
+.hero .in>div:first-child{display:contents}
+.kicker{grid-column:1/-1;font-size:.92rem;letter-spacing:0}
+.hero h1{grid-column:1/-1;font-size:clamp(2.7rem,1.3rem + 5.6vw,6rem);line-height:.98;max-width:15ch;margin:18px 0 clamp(32px,5vw,68px)}
+.hero h1 em.q{font:inherit;letter-spacing:inherit;color:inherit}
+.hero .introd{grid-column:1/6}
+.hero .lede{opacity:1;color:var(--bink);font-size:clamp(1.08rem,1rem + .4vw,1.28rem);line-height:1.55}
+.heroviz{grid-column:7/-1;background:none;border:0;border-radius:0;padding:0;max-width:none;justify-self:stretch;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0 28px;align-items:end}
+.heroviz .big{font-size:clamp(3.4rem,2.4rem + 3.4vw,5.6rem);line-height:.86}
+.heroviz .hcap{font-size:1rem;margin:0;color:var(--bink)}
+.heroviz .spark,.slapair,.total{grid-column:1/-1}
+.heroviz .spark{margin-top:26px}
+.heroviz .spark .tgtl{font-size:8px}
+.slapair b{font-size:1.9rem}.slapair span,.total span{font-size:.92rem}
+.total{align-items:center;gap:20px;margin-top:22px;padding:18px 0 0}.total b{font-size:2.5rem}
+.hero .opsrow{grid-column:1/-1;max-width:none;margin:clamp(40px,5vw,72px) 0 0;border-bottom:0}
+.opsrow li{padding:22px 20px 30px 0;gap:6px}.opsrow li+li{padding-left:24px}
+.opsrow b{font-size:clamp(2.1rem,1.5rem + 2vw,3.3rem);color:var(--bink)}
+.opsrow span{font-size:.95rem}
+
+/* competencies: a ruled table */
+.comp{background:var(--paper);border:0}
+.comp .in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:0 32px;padding-block:clamp(48px,6vw,84px)}
+.comp-h{grid-column:1;grid-row:1/5;font-size:clamp(1.6rem,1.3rem + 1vw,2.1rem);line-height:1.1}
+.cbox{grid-column:2;border:0;border-top:1px solid var(--line);border-radius:0;padding:18px 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:4px 28px}
+.cbox:nth-of-type(1){border-top-color:var(--ink)}
+.comp h3{font-size:1.05rem;color:var(--ink);margin:0;grid-row:1/3}
+.comp p,.comp p.code{font-size:1rem;margin:0;grid-column:2}
+
+/* projects: two lead cases, then an index */
+#work{background:var(--tile)}
+#cases{grid-template-columns:repeat(12,minmax(0,1fr));gap:0 48px}
+details.case,.item{background:none;border:0;border-radius:0;overflow:visible}
+.cgrid details.case,.cgrid details.case:hover{border-top:1px solid var(--line)}
+.c-ico{display:none}
+.cgrid .s-title{font-family:var(--d);font-weight:500;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em}
+.c-met{font-size:1rem;color:var(--ink)}
+.c-met b{font-family:var(--d);font-weight:500;font-size:1.5em;line-height:1;letter-spacing:-.01em;font-variant-numeric:lining-nums}
+.c-out{font-size:1rem;color:var(--mid);margin:0}
+.c-foot{border:0;margin:0;padding:0;font-size:.9rem;color:var(--mid)}
+details.case>summary:hover .s-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+#cases details.case{grid-column:1/-1}
+#cases details.case>summary{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3.4fr) 7.2rem;gap:4px 32px;align-items:baseline;padding:24px 0}
+#cases .c-out{grid-column:2;grid-row:1}#cases .c-met{grid-column:3;grid-row:1}#cases .c-foot{grid-column:4;grid-row:1}
+#cases details.case:last-child{border-bottom:1px solid var(--line)}
+#cases details.lead{border-top:2px solid var(--ink)}
+#cases details.lead:nth-child(1){grid-column:1/8}#cases details.lead:nth-child(2){grid-column:8/-1}
+#cases details.lead{align-self:stretch;margin-bottom:clamp(36px,5vw,64px)}
+#cases details.lead>summary{display:flex;flex-direction:column;align-items:stretch;gap:10px;height:100%;padding:18px 0 0}
+#cases .lead .s-title{font-size:clamp(1.8rem,1.4rem + 1.4vw,2.5rem);font-weight:400;line-height:1.06}
+#cases .lead .c-met b{font-size:clamp(2.4rem,2rem + 1.4vw,3.2rem);font-weight:400;margin-right:.08em}
+#cases .lead .c-out{max-width:52ch}
+#cases .lead .c-foot{margin-top:auto;padding-top:14px}
+.lv{display:grid;height:190px;margin:16px 0 4px;align-items:end}
+.lv.v{grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;border-bottom:1px solid var(--ink)}
+.lv.v i{display:block;background:var(--bar);height:calc(var(--h)*1%);min-height:3px}.lv.v i:last-child{background:var(--accent)}
+.lv.h{align-content:center;gap:8px}
+.lv.h span{display:flex;justify-content:space-between;font-size:.95rem;color:var(--mid)}.lv.h span b{color:var(--ink);font-weight:600}
+.lv.h i{display:block;height:34px;background:var(--bar);width:calc(var(--h)*1%)}.lv.h i.k{background:var(--accent);margin-top:0}
+.lv.h span+i{margin-bottom:12px}
+.lvx{display:flex;justify-content:space-between;font-size:.9rem;color:var(--mid)}
+.more-h{font-family:var(--d);font-weight:400;font-size:clamp(1.6rem,1.3rem + 1vw,2.1rem);margin:clamp(52px,7vw,92px) 0 20px}
+#cases2{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;align-items:stretch}
+#cases2 details.case{border-top:1px solid var(--ink)}
+#cases2.compact details.case>summary{padding:16px 0 28px;height:100%;gap:8px}
+#cases2 .s-title{font-size:1.35rem}#cases2 .c-met,#cases2 .c-out{font-size:1rem;margin:0}
+#cases2 .c-foot{margin-top:auto;padding-top:10px;border:0;font-size:.9rem}
+.more{display:block;columns:2;column-gap:56px;border-top:1px solid var(--ink)}
+.item{break-inside:avoid;padding:16px 0;border-bottom:1px solid var(--line)}
+.item h4{font-size:1.05rem}.item p{font-size:1rem}.item p.tags{font-size:.9rem;color:var(--goldt);font-weight:500}
+
+/* dashboards */
+.data{background:var(--paper);border:0}
+.dtabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line);margin-bottom:clamp(28px,4vw,48px)}
+.dtab{border:0;border-top:2px solid transparent;border-radius:0;background:none;padding:16px 20px 18px 0;margin-bottom:-1px}
+.dtab+.dtab{padding-left:20px}
+.dtab:hover{transform:none;box-shadow:none;border-color:var(--bar)}
+.dtab .dt{font-weight:600;color:var(--mid)}.dtab .dd{font-size:.9rem}
+.dtab[aria-selected="true"]{background:none;box-shadow:inset 0 -3px 0 var(--accent);border-color:transparent}
+.dtab[aria-selected="true"] .dt{color:var(--ink)}
+.panel{gap:clamp(32px,4vw,52px)}
+.takeaway-box{background:none;border:0;padding:0;font-family:var(--d);font-size:clamp(1.35rem,1.1rem + 1.1vw,1.95rem);line-height:1.28;letter-spacing:-.01em;max-width:44em}
+.takeaway-box b{font-family:var(--f);font-size:.95rem;font-weight:600;letter-spacing:0;color:var(--goldt);margin-bottom:10px}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-block:1px solid var(--line)}
+.stat{background:none;border-radius:0;padding:18px 20px 20px 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:20px}
+.stat b{font-size:clamp(2rem,1.5rem + 1.7vw,3rem);color:var(--ink);margin-bottom:6px}
+.stat span,.stat em{font-size:.95rem}
+.g2{gap:48px 64px}
+.chart h4,h3.ch{font-size:1.15rem;font-weight:600}
+.chart .sub,.legend,.hb,.cap{font-size:.92rem}
+.cols{height:210px}.colb .v{font-size:.84rem}.xl span{font-size:.82rem;color:var(--mid)}
+.colb .bar{max-width:46px;border-radius:0}
+.hb .t,.cap .seat,.mbt,.mbf,.stack{border-radius:0}.hb .t{height:12px}.stack{height:18px}
+.target span,.tl-when{font-size:.85rem}
+.note{border:0;padding:0;font-weight:400}
+.opts{gap:0}
+.opts .opt,#svcAll{border-radius:0;background:none;border:0;border-bottom:2px solid var(--line);padding:9px 14px;font-size:.95rem;font-weight:500;color:var(--mid)}
+.opts .opt:hover,#svcAll:hover{color:var(--ink)}
+.opts .opt[aria-pressed="true"],#svcAll[aria-pressed="true"]{background:none;color:var(--ink);border-color:var(--accent)}
+.ldet{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 0}
+.ldet summary{padding-block:6px}
+.ltable{font-size:.95rem}.ltable thead th{font-size:.9rem}
+.dnext{border:0;border-bottom:1px solid var(--accent);padding:8px 0;font-size:1rem}.dnext:hover{background:none;color:var(--ink)}
+button.colb::after{border-radius:2px;font-size:.84rem}
+.foot{font-size:.92rem;color:var(--mid)}
+
+/* recognition */
+.lead-q,.lead-q.lead-first{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px clamp(40px,7vw,104px);padding-bottom:clamp(40px,5vw,68px);margin-bottom:clamp(36px,4.5vw,60px)}
+.rec .lead-q+.lead-q{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.lead-q blockquote{font-family:var(--d);font-weight:400;max-width:none;font-size:clamp(1.3rem,1.1rem + 1vw,1.85rem);line-height:1.36;color:var(--bink)}
+.lead-first blockquote{font-size:clamp(1.5rem,1.15rem + 1.6vw,2.45rem);line-height:1.24}
+.lead-q blockquote::before,.quotes blockquote::before{content:"“";display:inline;font:inherit;color:inherit;margin:0;vertical-align:0}
+.lead-q blockquote::after,.quotes blockquote::after{content:"”";font:inherit;color:inherit;margin:0;vertical-align:0}
+.award-tag{font-size:1rem;margin-bottom:16px}
+.impact .cited{grid-template-columns:1fr;gap:0}
+.impact .cited li{display:grid;grid-template-columns:7.4rem minmax(0,1fr);gap:18px;align-items:baseline;background:none;border:0;border-top:1px solid var(--bline);border-radius:0;padding:14px 0}
+.impact .cited b{font-size:1.9rem}.cited span{font-size:1rem}
+.side-award{border:0;padding:0}.side-award p{font-size:1.05rem}.side-award .award-tag{margin-bottom:4px}
+.quotes{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:28px 44px;margin-top:0}
+.quotes figure{background:none;border:0;border-radius:0;padding:0;justify-content:flex-start;gap:12px}
+.quotes blockquote{font-size:1.05rem;line-height:1.6}.quotes figcaption{font-size:.92rem}
+.rec .also{opacity:1;font-size:1rem;margin-top:44px;max-width:80ch}
+
+/* background and contact */
+#background{background:var(--tile)}
+.two{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(40px,6vw,88px)}
+.bg-sub{font-size:1.15rem;font-weight:600;color:var(--ink)}
+.list{border-top:1px solid var(--ink)}
+.list li{grid-template-columns:9.5rem minmax(0,1fr);padding:18px 0}.creds li{padding:13px 0}
+.list .when,.list .emp,.list span span,.creds li>span:last-child,.cidd,.list small{font-size:.95rem;color:var(--mid)}
+.list b{font-size:1.12rem}.list .desc{font-size:1rem!important;margin-top:5px}
+.verify{font-size:.92rem}
+.end .label{font-size:1.1rem;color:var(--bink)}
+.end h2{font-size:clamp(2.6rem,1.6rem + 4vw,5rem)}
+.end .bigmail{font-size:clamp(1.5rem,.8rem + 3vw,3rem)}
+footer{font-size:.9rem}
+
+/* case study window: a two-column brief */
+.cdlg{border-radius:0;border:0;width:min(1140px,94vw)}
+.cdlg-h{padding:26px 32px 20px}
+.cdlg-ht h3{font-size:clamp(1.7rem,1.3rem + 1.6vw,2.6rem);line-height:1.05;margin-bottom:8px}
+.cdlg-w{font-size:.95rem;color:var(--mid)}
+.cdlg .c-x{width:44px;height:44px;border-radius:0;border:0}
+.cdlg-b .case-body{grid-template-columns:minmax(0,21rem) minmax(0,1fr)}
+.viz{background:var(--paper);border-right:0!important;border-bottom:0!important;padding:28px 32px}
+.txt{padding:28px 32px 36px}
+.viz .fig{font-size:clamp(2.6rem,2rem + 1.8vw,3.6rem);color:var(--ink)}
+.figl,.mb,.flow,.vizcap{font-size:.92rem}.mx span{font-size:.84rem}
+.mb{grid-template-columns:7rem minmax(0,1fr) 3.6rem}
+.meta{font-size:.95rem;font-weight:500}
+.cdlg .pcr{grid-template-columns:9.5rem minmax(0,1fr);gap:0 24px}
+.pcr dt,.pcr dd{border-top:1px solid var(--line);padding-block:14px!important}
+.pcr dt{font-size:.98rem;font-weight:600;color:var(--ink)}
+.pcr dt.res{color:var(--goldt)}.pcr dt.res,.pcr dd.res{border-top:2px solid var(--gold)}
+.pcr dd.res{background:none;border-left:0;padding-inline:0;font-weight:400}
+.flow span{border-radius:0;background:none}.dots i{border-radius:0}
+.cdlg-nav{padding:12px 32px}.cdlg-btn{border:0;padding:10px 0;font-size:.95rem}
+.golink{font-size:.98rem}
+
+@media (max-width:1000px){
+  #cases details.case>summary{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:6px 28px}
+  #cases .c-met{grid-column:1;grid-row:2}#cases .c-foot{grid-column:2;grid-row:2}
+  .hero .introd{grid-column:1/-1}.heroviz{grid-column:1/-1;margin-top:44px}
+  .dtabs{grid-template-columns:repeat(2,minmax(0,1fr))}.dtab,.dtab+.dtab{padding-inline:0 16px}
+}
+@media (max-width:760px){
+  .sec-h,.comp .in,.cbox,.two,.lead-q,.lead-q.lead-first,.rec .lead-q+.lead-q,.quotes,#cases2{grid-template-columns:minmax(0,1fr)}
+  .comp-h,.cbox{grid-column:1;grid-row:auto}.comp-h{margin-bottom:18px}
+  .comp h3,.comp p,.comp p.code{grid-column:1;grid-row:auto}
+  #cases details.lead:nth-child(n){grid-column:1/-1;margin-bottom:36px}
+  #cases details.case:not(.lead)>summary{grid-template-columns:minmax(0,1fr);gap:8px;padding:20px 0}
+  #cases details.case:not(.lead) :is(.c-out,.c-met,.c-foot){grid-column:1;grid-row:auto}
+  #cases2 details.case{padding:0}.more{columns:1}
+  .lv{height:150px}.lv.v{gap:6px}
+  .stats,.opsrow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(odd){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .opsrow li:nth-child(odd){padding-left:0;border-left:0}.opsrow li:nth-child(n+3){border-top:1px solid var(--bline)}
+  .cols{height:170px}.colb .v{font-size:.72rem}.xl span{font-size:.68rem}
+  .hb{grid-template-columns:minmax(0,8.4rem) minmax(0,1fr) 3.2rem;font-size:.88rem}
+  .cdlg-h,.viz,.txt{padding-inline:20px}.cdlg-nav{padding-inline:20px}
+  .cdlg-b .case-body,.cdlg .pcr{grid-template-columns:minmax(0,1fr)}
+  .cdlg .pcr dd{border-top:0;padding-top:0!important;margin:0}.cdlg .pcr dd.res{border-top:0}
+  .list li{grid-template-columns:minmax(0,1fr);gap:2px}.list.creds li{gap:14px}
+}
+@media (max-width:620px){.mast nav a{padding:8px 0;margin-inline:7px}.mast .in{flex-wrap:wrap;gap:0;padding-block:10px 4px}.mast b{flex:1 0 100%}.mast nav{width:100%;margin-inline:-7px}.mast nav a{font-size:.88rem}.dtabs{grid-template-columns:minmax(0,1fr)}.dtab,.dtab+.dtab{padding-block:10px 12px}}
+@media (max-width:460px){.heroviz{grid-template-columns:minmax(0,1fr)}.heroviz .hcap{margin-top:12px}.total{flex-direction:column;align-items:flex-start;gap:4px}}
+.hero h1{max-width:20ch}
+.comp-h{font-weight:400}
+.more{columns:auto}
+.item{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,3fr);gap:4px 32px;align-items:baseline}
+.item p.tags{margin:0}
+.colb .v{position:relative;z-index:1;background:var(--paper);padding-inline:2px;line-height:1.2}
+.stat em.over,:root:not([data-theme="dark"]) .stat em.over{color:var(--goldt)}
+.cdlg .viz .fig{font-size:2.35rem}
+.cdlg .c-x svg{width:20px;height:20px}
+@media (max-width:760px){.item{grid-template-columns:minmax(0,1fr)}}
+.stat b{font-size:clamp(1.9rem,1.4rem + 1.4vw,2.6rem)}
+.cyc .colb .v{font-size:.78rem;padding:0;letter-spacing:-.02em}
+.cdlg-nav{gap:24px}
+@media (max-width:760px){
+  #cases{grid-template-columns:minmax(0,1fr);gap:0}
+  .cdlg{width:100vw}
+  .target span{top:-36px}
+  .cyc .colb .v{font-size:.62rem}
+}
+@media (max-width:620px){.mast nav{margin:0;justify-content:space-between;gap:8px;overflow:visible}.mast nav a{margin:0;font-size:.84rem;letter-spacing:-.01em}}
+#weekX span:last-child{display:flex;justify-content:flex-end}
+.creds li>:first-child{min-width:0;overflow-wrap:anywhere}
+@media (max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+.data{overflow-x:clip}
 </style>
 <script type="text/javascript">
   (function(c,l,a,r,i,t,y){
@@ -533,20 +767,14 @@ html.dlg-open{overflow:hidden}
     <div>
       <p class="kicker">IT Leadership | Project Management | Service Delivery | Technology Strategy</p>
       <h1>IT leadership backed by <em class="q">measurable results.</em></h1>
-      <p class="lede">I oversee Learning Spaces IT operations at Purdue University Fort Wayne, leading service delivery, team development, technology investments, and lifecycle planning.</p>
-      <ul class="opsrow" aria-label="Scope of responsibility">
-        <li><b>325+</b><span>Computers Replaced</span></li>
-        <li><b>5 → 13</b><span>Team Growth</span></li>
-        <li><b>1,300+</b><span>Computers Managed</span></li>
-        <li><b>~80</b><span>Printers Managed</span></li>
-      </ul>
+      <div class="introd"><p class="lede">I oversee Learning Spaces IT operations at Purdue University Fort Wayne, leading service delivery, team development, technology investments, and lifecycle planning.</p>
       <div class="cta-row">
         <button class="btn gold" id="copyEmail" type="button">Copy Email</button>
         <a class="btn line" href="https://www.linkedin.com/in/majedmaktari/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn line" href="#work">Explore Projects</a>
         <span class="ok" id="copied" aria-live="polite"></span>
         <span id="emailText" hidden>maktarimajed@gmail.com</span>
-      </div>
+      </div></div>
     </div>
     <div class="heroviz">
       <div class="big">97.5%</div>
@@ -560,6 +788,12 @@ html.dlg-open{overflow:hidden}
       <div class="slapair"><div><b>28.1%</b><span>Fall 2023</span></div><div><b>0.7%</b><span>Spring 2026</span></div></div>
       <div class="total"><b>$129,280</b><span>Estimated cost avoidance through data-driven Windows 11 modernization.</span></div>
     </div>
+      <ul class="opsrow" aria-label="Scope of responsibility">
+        <li><b>325+</b><span>Computers Replaced</span></li>
+        <li><b>5 → 13</b><span>Team Growth</span></li>
+        <li><b>1,300+</b><span>Computers Managed</span></li>
+        <li><b>~80</b><span>Printers Managed</span></li>
+      </ul>
   </div>
 </section>
 
@@ -580,6 +814,20 @@ html.dlg-open{overflow:hidden}
       <p>Explore project scope, approach, and outcomes.</p>
     </div>
     <div id="cases" class="cgrid">
+      <details class="case lead" data-lenses="it-management analytics">
+        <summary><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.2a3 3 0 0 1 0 5.6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg></span><span class="s-title">IT Service Delivery Transformation</span><span class="c-met"><b>97.5%</b> Reduction in SLA Miss Rate</span><span class="c-out">Scaled support operations while improving service performance and reliability.</span><span class="lv v" aria-hidden="true"><i style="--h:100.0"></i><i style="--h:68.0"></i><i style="--h:46.6"></i><i style="--h:46.3"></i><i style="--h:33.5"></i><i style="--h:31.7"></i><i style="--h:7.1"></i><i style="--h:2.5"></i></span><span class="lvx" aria-hidden="true"><span>28.1%, Fall 2023</span><span>0.7%, Spring 2026</span></span><span class="c-foot"><span class="c-when"><span class="c-date">Oct 2023–Present</span></span><span class="s-chev" aria-hidden="true"></span></span></summary>
+        <div class="case-body">
+          <div class="viz"><b class="fig">28.1% → 0.7%</b><p class="figl">SLA miss rate, Fall 2023–Spring 2026</p><div class="mbars"><div class="mb"><span>Team, Oct 2023</span><div class="mbt"><div class="mbf mute" style="width:38.5%"></div></div><b>5</b></div><div class="mb"><span>Team, 2026</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>13</b></div><div class="mb"><span>Fall 2023 tickets</span><div class="mbt"><div class="mbf mute" style="width:28.4%"></div></div><b>57</b></div><div class="mb"><span>Fall 2025 tickets</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>201</b></div></div><p class="vizcap"><span>About 19 technicians trained since 2023</span></p><a class="golink" href="#data" data-open="t-svc">View dashboard →</a></div>
+          <div class="txt"><p class="meta">Team Leadership · Service Delivery · ITIL 4</p><dl class="pcr"><dt>Business Challenge</dt><dd>In Fall 2023, ticketing was inconsistent, reporting was limited, support was split between two specialized teams, and 28.1% of tickets missed SLA.</dd><dt>Role &amp; Responsibilities</dt><dd>Lead hiring, scheduling, training, intake design, and performance reporting, working with technicians, student staff, the Purdue IT service desk, faculty, and campus departments. Coordinate change requests, including implementation planning and stakeholder coordination.</dd><dt>Project Approach</dt><dd>Unified the two groups into one cross-trained team, introduced proactive lab rounds and structured applicant assessments, standardized ticketing, launched Quick Ticket QR intake, and tracked performance against a 5% target in Power BI. Coverage had to expand across more locations while student technicians worked around class schedules.</dd><dt class="res">Results &amp; Impact</dt><dd class="res"><b>The team grew from 5 to 13, with about 19 technicians trained since 2023.</b> Fall semester tickets rose from 57 to 201 while the SLA miss rate fell to 0.7% by Spring 2026. Several changes overlapped, so no single one is credited with the result.</dd></dl></div>
+        </div>
+      </details>
+      <details class="case lead" data-lenses="projects analytics systems">
+        <summary><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span class="s-title">Technology Modernization</span><span class="c-met"><b>325+</b> Computers Replaced</span><span class="c-out">Optimized Windows 11 deployment and technology investments through utilization analysis.</span><span class="lv h" aria-hidden="true"><span>Flagged <b>271</b></span><i style="--h:100"></i><span>Replaced <b>143</b></span><i class="k" style="--h:52.8"></i></span><span class="c-foot"><span class="c-when"><span class="c-date">2024–2026</span></span><span class="s-chev" aria-hidden="true"></span></span></summary>
+        <div class="case-body">
+          <div class="viz"><b class="fig">271 → 143</b><p class="figl">Windows 11 replacements after reviewing peak use by room</p><div class="mbars"><div class="mb"><span>Flagged</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>271</b></div><div class="mb"><span>Replaced</span><div class="mbt"><div class="mbf " style="width:52.8%"></div></div><b>143</b></div></div><p class="vizcap"><span>128 fewer purchases</span></p><p class="figl" style="margin:16px 0 6px">Computers replaced per annual refresh</p><div class="mbars"><div class="mb"><span>2024</span><div class="mbt"><div class="mbf mute" style="width:15.3%"></div></div><b>31</b></div><div class="mb"><span>2025</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>202+</b></div><div class="mb"><span>2026</span><div class="mbt"><div class="mbf mute" style="width:45.5%"></div></div><b>92</b></div></div><a class="golink" href="#data" data-open="t-lab">View dashboard →</a></div>
+          <div class="txt"><p class="meta">Program Management · Capacity Planning · Power BI</p><dl class="pcr"><dt>Business Challenge</dt><dd>About 1,300 lab, classroom, kiosk, and loaner computers require replacement on a six- to seven-year cycle. With Windows 10 support ending October 14, 2025, a readiness scan flagged 271 computers that couldn’t run Windows 11, and the default plan was to replace them all.</dd><dt>Role &amp; Responsibilities</dt><dd>Plan and coordinate the annual summer refreshes and led the Windows 11 readiness assessment, working with academic departments, student housing, endpoint and infrastructure teams, and vendors. Procurement was approved collaboratively.</dd><dt>Project Approach</dt><dd>Built Power BI dashboards from TDX ITAM (Sassafras) data, then sized each room to its peak concurrent use before ordering. Constraints included the fixed deadline, unsupported processors or missing TPM 2.0, and summer-only installation.</dd><dt class="res">Results &amp; Impact</dt><dd class="res"><b>Purchased 143 computers instead of 271 (47% fewer), an estimated $129,280 in cost avoidance.</b> The 2024, 2025, and 2026 refreshes replaced 325+ computers in total, reusing serviceable machines where possible.</dd></dl></div>
+        </div>
+      </details>
       <details class="case" data-lenses="it-management projects analytics">
         <summary><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span><span class="s-title">Strategic Lifecycle Planning</span><span class="c-met">Lifecycle Planning for <b>1,300+</b> Computers</span><span class="c-out">Developed a six-year replacement forecast balancing financial requirements and infrastructure risk.</span><span class="c-foot"><span class="c-when"><span class="c-date">Nov 2026</span></span><span class="s-chev" aria-hidden="true"></span></span></summary>
         <div class="case-body">
@@ -596,20 +844,6 @@ html.dlg-open{overflow:hidden}
         <div class="case-body">
           <div class="viz"><b class="fig">$21,801</b><p class="figl">below a competing quote for a 22-seat esports lab (29%)</p><div class="mbars"><div class="mb"><span>Alienware quote</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>$74.4K</b></div><div class="mb"><span>Dell, ordered</span><div class="mbt"><div class="mbf " style="width:70.7%"></div></div><b>$52.6K</b></div></div><a class="golink" href="#data" data-open="t-life" data-unit="cost">View cost forecast →</a></div>
           <div class="txt"><p class="meta">Financial Stewardship · Procurement · Vendor Management</p><dl class="pcr"><dt>Business Challenge</dt><dd>One annual budget must cover computer replacement, TechHub services, paper, equipment, and other operating costs without gaps in service.</dd><dt>Role &amp; Responsibilities</dt><dd>Manage the annual operating budget and prepare each year’s purchasing plan, working with Purdue IT leadership, procurement, vendors, and departments that co-fund projects.</dd><dt>Project Approach</dt><dd>Prioritize spending using age, warranty, and utilization data; compare quotes; plan printer replacements from page volume; and coordinate departmental co-funding. Purchases must fit multiple funding lines, summer installation windows, and specialist needs such as diskless boot for the esports lab.</dd><dt class="res">Results &amp; Impact</dt><dd class="res"><b>Each annual computer refresh is planned and delivered within budget.</b> Specified comparable Dell Pro Max workstations for the esports lab at $2,392 each instead of a $3,383 Alienware quote. Prioritized printer replacements by use: 20 lab printers quoted in 2024 and 10 selected in 2025.</dd></dl></div>
-        </div>
-      </details>
-      <details class="case" data-lenses="it-management analytics">
-        <summary><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.2a3 3 0 0 1 0 5.6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg></span><span class="s-title">IT Service Delivery Transformation</span><span class="c-met"><b>97.5%</b> Reduction in SLA Miss Rate</span><span class="c-out">Scaled support operations while improving service performance and reliability.</span><span class="c-foot"><span class="c-when"><span class="c-date">Oct 2023–Present</span></span><span class="s-chev" aria-hidden="true"></span></span></summary>
-        <div class="case-body">
-          <div class="viz"><b class="fig">28.1% → 0.7%</b><p class="figl">SLA miss rate, Fall 2023–Spring 2026</p><div class="mbars"><div class="mb"><span>Team, Oct 2023</span><div class="mbt"><div class="mbf mute" style="width:38.5%"></div></div><b>5</b></div><div class="mb"><span>Team, 2026</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>13</b></div><div class="mb"><span>Fall 2023 tickets</span><div class="mbt"><div class="mbf mute" style="width:28.4%"></div></div><b>57</b></div><div class="mb"><span>Fall 2025 tickets</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>201</b></div></div><p class="vizcap"><span>About 19 technicians trained since 2023</span></p><a class="golink" href="#data" data-open="t-svc">View dashboard →</a></div>
-          <div class="txt"><p class="meta">Team Leadership · Service Delivery · ITIL 4</p><dl class="pcr"><dt>Business Challenge</dt><dd>In Fall 2023, ticketing was inconsistent, reporting was limited, support was split between two specialized teams, and 28.1% of tickets missed SLA.</dd><dt>Role &amp; Responsibilities</dt><dd>Lead hiring, scheduling, training, intake design, and performance reporting, working with technicians, student staff, the Purdue IT service desk, faculty, and campus departments. Coordinate change requests, including implementation planning and stakeholder coordination.</dd><dt>Project Approach</dt><dd>Unified the two groups into one cross-trained team, introduced proactive lab rounds and structured applicant assessments, standardized ticketing, launched Quick Ticket QR intake, and tracked performance against a 5% target in Power BI. Coverage had to expand across more locations while student technicians worked around class schedules.</dd><dt class="res">Results &amp; Impact</dt><dd class="res"><b>The team grew from 5 to 13, with about 19 technicians trained since 2023.</b> Fall semester tickets rose from 57 to 201 while the SLA miss rate fell to 0.7% by Spring 2026. Several changes overlapped, so no single one is credited with the result.</dd></dl></div>
-        </div>
-      </details>
-      <details class="case" data-lenses="projects analytics systems">
-        <summary><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><span class="s-title">Technology Modernization</span><span class="c-met"><b>325+</b> Computers Replaced</span><span class="c-out">Optimized Windows 11 deployment and technology investments through utilization analysis.</span><span class="c-foot"><span class="c-when"><span class="c-date">2024–2026</span></span><span class="s-chev" aria-hidden="true"></span></span></summary>
-        <div class="case-body">
-          <div class="viz"><b class="fig">271 → 143</b><p class="figl">Windows 11 replacements after reviewing peak use by room</p><div class="mbars"><div class="mb"><span>Flagged</span><div class="mbt"><div class="mbf mute" style="width:100%"></div></div><b>271</b></div><div class="mb"><span>Replaced</span><div class="mbt"><div class="mbf " style="width:52.8%"></div></div><b>143</b></div></div><p class="vizcap"><span>128 fewer purchases</span></p><p class="figl" style="margin:16px 0 6px">Computers replaced per annual refresh</p><div class="mbars"><div class="mb"><span>2024</span><div class="mbt"><div class="mbf mute" style="width:15.3%"></div></div><b>31</b></div><div class="mb"><span>2025</span><div class="mbt"><div class="mbf " style="width:100%"></div></div><b>202+</b></div><div class="mb"><span>2026</span><div class="mbt"><div class="mbf mute" style="width:45.5%"></div></div><b>92</b></div></div><a class="golink" href="#data" data-open="t-lab">View dashboard →</a></div>
-          <div class="txt"><p class="meta">Program Management · Capacity Planning · Power BI</p><dl class="pcr"><dt>Business Challenge</dt><dd>About 1,300 lab, classroom, kiosk, and loaner computers require replacement on a six- to seven-year cycle. With Windows 10 support ending October 14, 2025, a readiness scan flagged 271 computers that couldn’t run Windows 11, and the default plan was to replace them all.</dd><dt>Role &amp; Responsibilities</dt><dd>Plan and coordinate the annual summer refreshes and led the Windows 11 readiness assessment, working with academic departments, student housing, endpoint and infrastructure teams, and vendors. Procurement was approved collaboratively.</dd><dt>Project Approach</dt><dd>Built Power BI dashboards from TDX ITAM (Sassafras) data, then sized each room to its peak concurrent use before ordering. Constraints included the fixed deadline, unsupported processors or missing TPM 2.0, and summer-only installation.</dd><dt class="res">Results &amp; Impact</dt><dd class="res"><b>Purchased 143 computers instead of 271 (47% fewer), an estimated $129,280 in cost avoidance.</b> The 2024, 2025, and 2026 refreshes replaced 325+ computers in total, reusing serviceable machines where possible.</dd></dl></div>
         </div>
       </details>
       <details class="case" data-lenses="analytics systems">
